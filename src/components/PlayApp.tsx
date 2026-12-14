@@ -13,7 +13,15 @@ import { SoundControls } from "./SoundControls";
 import { UpiOverlay } from "./UpiOverlay";
 import { api, fileToSmallDataUrl, load, randomId, save } from "@/lib/client";
 import { sfx } from "@/lib/sound";
-import type { FFFAnswer, Player, RoomSnapshot } from "@/lib/types";
+import type { FFFAnswer, Phase, Player, RoomSnapshot } from "@/lib/types";
+
+/** Guest poll interval (ms). FFF timing is measured on the phone, so it doesn't need fast polling. */
+function guestPollDelay(phase: Phase | null): number {
+  if (typeof document !== "undefined" && document.visibilityState === "hidden") return 10000;
+  if (phase === "playing") return 1000;
+  if (phase === "fff") return 2000;
+  return 2500;
+}
 
 interface Me {
   id: string;
@@ -40,6 +48,7 @@ export default function PlayApp({ code }: { code: string }) {
   const fetching = useRef(new Set<string>());
   const lastCeleb = useRef<number | null>(null);
   const lastStatus = useRef<string | null>(null);
+  const phaseRef = useRef<Phase | null>(null);
 
   const join = async (e?: React.FormEvent) => {
     e?.preventDefault();
@@ -64,6 +73,7 @@ export default function PlayApp({ code }: { code: string }) {
   useEffect(() => {
     let alive = true;
     const poll = async () => {
+      const t0 = Date.now();
       const s = await api.snapshot(code);
       if (!alive) return;
       if (!s) {
@@ -71,8 +81,9 @@ export default function PlayApp({ code }: { code: string }) {
         return;
       }
       setOffline(false);
+      phaseRef.current = s.state?.phase ?? null;
       setSnap(s);
-      setOffset(s.now - Date.now() + (s.state?.clockSkew ?? 0));
+      setOffset(Math.round(s.now - (t0 + Date.now()) / 2 + (s.state?.clockSkew ?? 0)));
       const cid = s.state?.contestant?.id;
       const wanted = [cid, ...(s.state?.fffResults?.map((r) => r.playerId) ?? [])].filter(Boolean) as string[];
       for (const id of wanted) {
@@ -83,11 +94,27 @@ export default function PlayApp({ code }: { code: string }) {
         }
       }
     };
-    void poll();
-    const id = window.setInterval(() => void poll(), 1000);
+    // Adaptive polling: 1s only while a question is live, slower otherwise, much slower in a background tab.
+    let timer = 0;
+    let inFlight = false;
+    const loop = async () => {
+      inFlight = true;
+      await poll();
+      inFlight = false;
+      if (alive) timer = window.setTimeout(() => void loop(), guestPollDelay(phaseRef.current));
+    };
+    void loop();
+    const wake = () => {
+      if (document.visibilityState === "visible" && alive && !inFlight) {
+        window.clearTimeout(timer);
+        void loop();
+      }
+    };
+    document.addEventListener("visibilitychange", wake);
     return () => {
       alive = false;
-      window.clearInterval(id);
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", wake);
     };
   }, [code]);
 

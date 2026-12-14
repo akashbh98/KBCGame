@@ -104,32 +104,70 @@ const memory: Backend = {
 };
 
 /* ------------------------------ redis (REST) ------------------------------ */
+/*
+ * Free-tier friendly layout: one hash per room, so a poll is ONE command (HGETALL).
+ *   kbc:{code}     fields: state, host, intent, p:{playerId}, a:{playerId}
+ *   kbc:{code}:ph  field per player id -> selfie (fetched once, never polled)
+ * Multi-step writes run as a single EVAL script (one command each).
+ */
 
 const REDIS_URL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || "";
 const REDIS_TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || "";
 
-async function pipeline(cmds: (string | number)[][]): Promise<unknown[]> {
-  const res = await fetch(`${REDIS_URL.replace(/\/$/, "")}/pipeline`, {
+async function cmd(args: (string | number)[]): Promise<unknown> {
+  const res = await fetch(REDIS_URL.replace(/\/$/, ""), {
     method: "POST",
     headers: { Authorization: `Bearer ${REDIS_TOKEN}`, "Content-Type": "application/json" },
-    body: JSON.stringify(cmds),
+    body: JSON.stringify(args),
     cache: "no-store",
   });
-  if (!res.ok) throw new Error(`Redis error ${res.status}`);
-  const json = (await res.json()) as { result?: unknown; error?: string }[];
-  return json.map((j) => {
-    if (j.error) throw new Error(j.error);
-    return j.result;
-  });
+  const json = (await res.json().catch(() => ({}))) as { result?: unknown; error?: string };
+  if (!res.ok || json.error) throw new Error(json.error || `Redis error ${res.status}`);
+  return json.result;
 }
 
-const k = (code: string, part: string) => `kbc:${code}:${part}`;
+const roomKey = (code: string) => `kbc:${code}`;
+const photoKey = (code: string) => `kbc:${code}:ph`;
 
-function hashToObject(flat: unknown): Record<string, string> {
-  const out: Record<string, string> = {};
-  if (Array.isArray(flat)) for (let i = 0; i < flat.length; i += 2) out[String(flat[i])] = String(flat[i + 1]);
-  return out;
-}
+const LUA_WRITE_STATE = `
+local h = redis.call('HGET', KEYS[1], 'host')
+if h and h ~= ARGV[1] then return 0 end
+redis.call('HSET', KEYS[1], 'host', ARGV[1], 'state', ARGV[2])
+redis.call('EXPIRE', KEYS[1], ARGV[3])
+redis.call('EXPIRE', KEYS[2], ARGV[3])
+return 1`;
+
+const LUA_WRITE_PLAYER = `
+local f = 'p:' .. ARGV[1]
+if redis.call('HEXISTS', KEYS[1], f) == 0 then
+  local n = 0
+  for _, k in ipairs(redis.call('HKEYS', KEYS[1])) do
+    if string.sub(k, 1, 2) == 'p:' then n = n + 1 end
+  end
+  if n >= tonumber(ARGV[4]) then return 0 end
+end
+redis.call('HSET', KEYS[1], f, ARGV[2])
+redis.call('EXPIRE', KEYS[1], ARGV[5])
+if ARGV[3] ~= '' then
+  redis.call('HSET', KEYS[2], ARGV[1], ARGV[3])
+  redis.call('EXPIRE', KEYS[2], ARGV[5])
+end
+return 1`;
+
+const LUA_CLEAR_ANSWERS = `
+local h = redis.call('HGET', KEYS[1], 'host')
+if h and h ~= ARGV[1] then return 0 end
+for _, k in ipairs(redis.call('HKEYS', KEYS[1])) do
+  if string.sub(k, 1, 2) == 'a:' then redis.call('HDEL', KEYS[1], k) end
+end
+return 1`;
+
+const LUA_REMOVE_PLAYER = `
+local h = redis.call('HGET', KEYS[1], 'host')
+if h and h ~= ARGV[1] then return 0 end
+redis.call('HDEL', KEYS[1], 'p:' .. ARGV[2], 'a:' .. ARGV[2])
+redis.call('HDEL', KEYS[2], ARGV[2])
+return 1`;
 
 function safeParse<T>(s: unknown): T | null {
   if (typeof s !== "string") return null;
@@ -143,85 +181,52 @@ function safeParse<T>(s: unknown): T | null {
 const redis: Backend = {
   name: "redis",
   async read(code) {
-    const [state, hostKey, players, answers, intent] = await pipeline([
-      ["GET", k(code, "state")],
-      ["GET", k(code, "host")],
-      ["HGETALL", k(code, "players")],
-      ["HGETALL", k(code, "answers")],
-      ["GET", k(code, "intent")],
-    ]);
-    const p: Record<string, StoredPlayer> = {};
-    for (const [id, v] of Object.entries(hashToObject(players))) {
-      const parsed = safeParse<StoredPlayer>(v);
-      if (parsed) p[id] = { ...parsed, photo: undefined };
+    const flat = await cmd(["HGETALL", roomKey(code)]);
+    const data: RoomData = { state: null, hostKey: null, players: {}, answers: {}, intent: null };
+    if (!Array.isArray(flat)) return data;
+    for (let i = 0; i < flat.length; i += 2) {
+      const field = String(flat[i]);
+      const value = flat[i + 1];
+      if (field === "state") data.state = safeParse<GameState>(value);
+      else if (field === "host") data.hostKey = typeof value === "string" ? value : null;
+      else if (field === "intent") data.intent = safeParse<HotSeatIntent>(value);
+      else if (field.startsWith("p:")) {
+        const p = safeParse<StoredPlayer>(value);
+        if (p) data.players[field.slice(2)] = p;
+      } else if (field.startsWith("a:")) {
+        const a = safeParse<FFFSubmission>(value);
+        if (a) data.answers[field.slice(2)] = a;
+      }
     }
-    const a: Record<string, FFFSubmission> = {};
-    for (const [id, v] of Object.entries(hashToObject(answers))) {
-      const parsed = safeParse<FFFSubmission>(v);
-      if (parsed) a[id] = parsed;
-    }
-    return {
-      state: safeParse<GameState>(state),
-      hostKey: typeof hostKey === "string" ? hostKey : null,
-      players: p,
-      answers: a,
-      intent: safeParse<HotSeatIntent>(intent),
-    };
+    return data;
   },
   async readPhoto(code, id) {
-    const [photo] = await pipeline([["HGET", k(code, "photos"), id]]);
+    const photo = await cmd(["HGET", photoKey(code), id]);
     return typeof photo === "string" ? photo : null;
   },
   async writeState(code, state, hostKey) {
-    const [set, existing] = await pipeline([
-      ["SET", k(code, "host"), hostKey, "NX", "EX", TTL_SECONDS],
-      ["GET", k(code, "host")],
-    ]);
-    void set;
-    if (existing !== hostKey) return false;
-    await pipeline([
-      ["SET", k(code, "state"), JSON.stringify(state), "EX", TTL_SECONDS],
-      ["EXPIRE", k(code, "host"), TTL_SECONDS],
-    ]);
-    return true;
+    const ok = await cmd(["EVAL", LUA_WRITE_STATE, 2, roomKey(code), photoKey(code), hostKey, JSON.stringify(state), TTL_SECONDS]);
+    return Number(ok) === 1;
   },
   async writePlayer(code, p) {
     const { photo, ...rest } = p;
-    const [count, exists] = await pipeline([
-      ["HLEN", k(code, "players")],
-      ["HEXISTS", k(code, "players"), p.id],
+    const ok = await cmd([
+      "EVAL", LUA_WRITE_PLAYER, 2, roomKey(code), photoKey(code),
+      p.id, JSON.stringify(rest), photo ?? "", MAX_PLAYERS, TTL_SECONDS,
     ]);
-    if (!exists && Number(count) >= MAX_PLAYERS) return false;
-    const cmds: (string | number)[][] = [
-      ["HSET", k(code, "players"), p.id, JSON.stringify(rest)],
-      ["EXPIRE", k(code, "players"), TTL_SECONDS],
-    ];
-    if (photo) cmds.push(["HSET", k(code, "photos"), p.id, photo], ["EXPIRE", k(code, "photos"), TTL_SECONDS]);
-    await pipeline(cmds);
-    return true;
+    return Number(ok) === 1;
   },
   async writeAnswer(code, playerId, sub) {
-    await pipeline([
-      ["HSET", k(code, "answers"), playerId, JSON.stringify(sub)],
-      ["EXPIRE", k(code, "answers"), TTL_SECONDS],
-    ]);
+    await cmd(["HSET", roomKey(code), `a:${playerId}`, JSON.stringify(sub)]);
   },
   async writeIntent(code, intent) {
-    await pipeline([["SET", k(code, "intent"), JSON.stringify(intent), "EX", TTL_SECONDS]]);
+    await cmd(["HSET", roomKey(code), "intent", JSON.stringify(intent)]);
   },
   async clearAnswers(code, hostKey) {
-    const [hk] = await pipeline([["GET", k(code, "host")]]);
-    if (hk && hk !== hostKey) return;
-    await pipeline([["DEL", k(code, "answers")]]);
+    await cmd(["EVAL", LUA_CLEAR_ANSWERS, 1, roomKey(code), hostKey]);
   },
   async removePlayer(code, id, hostKey) {
-    const [hk] = await pipeline([["GET", k(code, "host")]]);
-    if (hk && hk !== hostKey) return;
-    await pipeline([
-      ["HDEL", k(code, "players"), id],
-      ["HDEL", k(code, "photos"), id],
-      ["HDEL", k(code, "answers"), id],
-    ]);
+    await cmd(["EVAL", LUA_REMOVE_PLAYER, 2, roomKey(code), photoKey(code), hostKey, id]);
   },
 };
 

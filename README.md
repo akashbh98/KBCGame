@@ -22,13 +22,16 @@ npm run build      # production build (type-checked)
 npm run lint
 ```
 
-## Real-time sync (zero config)
-Rooms are synced by polling a small API route (`/api/room/[code]`) about once a second.
-- **No configuration:** state is kept in server memory. This works for `npm run dev`, a single `next start` server on your LAN, and small demos.
-- **Reliable on Vercel:** add **Upstash Redis** (free tier, Vercel Marketplace). It sets `KV_REST_API_URL` / `KV_REST_API_TOKEN`, and the app switches to Redis automatically over its REST API, with no SDK. Serverless instances don't share memory, so production multiplayer on Vercel needs this.
-- Hot Seat mode runs entirely in the browser (localStorage) and never needs the network.
+## Real-time sync (zero config, free-tier friendly)
+Rooms sync by polling a small API route (`/api/room/[code]`). Polling speeds up only when it matters:
+phones check every 1s while a question is live, every 2–2.5s in the lobby or during FFF (FFF times are measured on the phone itself), and every 10s in a background tab.
 
-Each writer has its own key (the host owns the game state, and each guest owns their own player and answer fields), so guests can't overwrite each other. Correct answers are removed from the state before it is sent to guests.
+- **No config:** state lives in server memory — perfect for `npm run dev` or a single `next start` server on your Wi-Fi.
+- **Reliable on Vercel:** connect **Upstash for Redis** (Vercel → Storage, free plan). It sets `KV_REST_API_URL` / `KV_REST_API_TOKEN` and the app switches to Redis automatically (plain REST, no SDK). Serverless instances don't share memory, so do this for multiplayer on Vercel.
+- **Cost:** each room is one Redis hash, so every poll is a single command and multi-step writes are single Lua scripts. A 1-hour game with 10 phones uses roughly 40K commands — about a dozen game nights inside Upstash's free 500K commands/month.
+- Hot Seat mode runs entirely in the browser (localStorage) and never touches the network.
+
+Each writer owns its own field (host → game state, each guest → their own player/answer field), so guests never overwrite each other. Correct answers are stripped from what guests receive.
 
 ## Custom questions JSON
 ```json

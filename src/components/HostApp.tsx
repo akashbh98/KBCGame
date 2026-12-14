@@ -33,6 +33,21 @@ import type { FFFSubmission, GameState, Lifelines, Mode, Player, Question, RoomS
 const CUSTOM_KEY = "kbc-custom-questions";
 const SETTINGS_KEY = "kbc-last-settings";
 
+/** How long the host waits between polls (ms) in each phase. */
+function hostPollDelay(g: GameState): number {
+  switch (g.phase) {
+    case "lobby":
+      return 2000; // see joiners appear
+    case "fff":
+      return 1500; // live leaderboard
+    case "playing":
+      // Remote contestant may lock answers from their phone; otherwise we only need occasional checks.
+      return g.contestant && !g.contestant.id.startsWith("local-") ? 1000 : 3000;
+    default:
+      return 4000;
+  }
+}
+
 export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
   const stateKey = `kbc-host-${code}`;
   const sync = mode === "multiplayer";
@@ -109,6 +124,7 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
     if (!sync) return;
     let alive = true;
     const poll = async () => {
+      const t0 = Date.now();
       const snap = await api.snapshot(code);
       if (!alive) return;
       if (!snap) {
@@ -120,8 +136,8 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
       setAnswers(snap.answers);
 
       const cur = gameRef.current;
-      const skew = Date.now() - snap.now;
-      if (Math.abs(skew - cur.clockSkew) > 250) update((s) => ({ ...s, clockSkew: skew, v: s.v + 1 }));
+      const skew = Math.round((t0 + Date.now()) / 2 - snap.now);
+      if (Math.abs(skew - cur.clockSkew) > 600) update((s) => ({ ...s, clockSkew: skew, v: s.v + 1 }));
       // Re-publish if the store lost our state (e.g. a cold serverless instance).
       if (!snap.state || snap.state.v !== gameRef.current.v) {
         void api.publish(code, hostKey, G.sanitize(gameRef.current));
@@ -163,11 +179,16 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
         }
       }
     };
-    void poll();
-    const id = window.setInterval(() => void poll(), 1000);
+    // Adaptive polling keeps free-tier usage low: fast only when something can change quickly.
+    let timer = 0;
+    const loop = async () => {
+      await poll();
+      if (alive) timer = window.setTimeout(() => void loop(), hostPollDelay(gameRef.current));
+    };
+    void loop();
     return () => {
       alive = false;
-      window.clearInterval(id);
+      window.clearTimeout(timer);
     };
   }, [sync, code, hostKey, update, selectOption]);
 
