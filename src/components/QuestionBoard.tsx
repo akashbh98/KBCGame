@@ -29,6 +29,12 @@ export function QuestionBoard({ q, onSelect, compact = false, peek = false }: Pr
                 {q.question.category === "Local" && <MapPin className="h-3 w-3" />}
                 {q.question.category}
               </span>
+              {q.question.by && (
+                <>
+                  <span>•</span>
+                  <span className="normal-case tracking-normal text-violet-200">✍️ by {q.question.by}</span>
+                </>
+              )}
             </div>
             <p className={`font-bold leading-snug ${compact ? "text-base sm:text-lg" : "text-lg sm:text-2xl lg:text-3xl"}`}>
               {q.question.q}

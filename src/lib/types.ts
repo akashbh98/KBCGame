@@ -17,7 +17,11 @@ export type RegionId =
   | "chandigarh"
   | "delhi"
   | "jaipur"
-  | "mumbai";
+  | "mumbai"
+  | "lucknow"
+  | "kolkata"
+  | "bengaluru"
+  | "hyderabad";
 
 export interface Question {
   id: string;
@@ -29,6 +33,17 @@ export interface Question {
   answer: number;
   fact?: string;
   region?: RegionId;
+  /** Name of the friend who suggested this question. */
+  by?: string;
+}
+
+/** A question proposed by a guest, waiting for the host's approval. */
+export interface Suggestion {
+  id: string;
+  playerId: string;
+  by: string;
+  at: number;
+  question: Question;
 }
 
 export interface FFFQuestion {
@@ -178,6 +193,8 @@ export interface RoomSnapshot {
   players: Player[];
   answers: Record<string, FFFSubmission>;
   intent: HotSeatIntent | null;
+  /** Only returned to the host. */
+  suggestions?: Suggestion[];
   now: number;
   backend: "redis" | "memory";
 }

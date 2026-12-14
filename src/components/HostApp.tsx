@@ -6,6 +6,7 @@ import {
   Cloud,
   CloudOff,
   Copy,
+  Inbox,
   Mail,
   Settings2,
   Trash2,
@@ -21,17 +22,22 @@ import { FFFHostView, FFFResultsView, pickFFFWinner } from "./FFF";
 import { FaceBadge } from "./FaceBadge";
 import { GameStage, type HostControls } from "./GameStage";
 import { Logo } from "./Logo";
+import { QuestionForm } from "./QuestionForm";
 import { SettingsPanel } from "./SettingsPanel";
+import { SuggestionsModal } from "./Suggestions";
 import { SoundControls } from "./SoundControls";
 import { UpiOverlay } from "./UpiOverlay";
-import { api, fileToSmallDataUrl, load, randomId, save } from "@/lib/client";
+import { api, fileToSmallDataUrl, load, randomId, save, type QuestionDraft } from "@/lib/client";
 import * as G from "@/lib/game";
+import { rememberSeen } from "@/lib/questions";
 import { regionLabel } from "@/lib/regions";
 import { sfx } from "@/lib/sound";
-import type { FFFSubmission, GameState, Lifelines, Mode, Player, Question, RoomSnapshot } from "@/lib/types";
+import type { FFFSubmission, GameState, Lifelines, Mode, Player, Question, RoomSnapshot, Suggestion } from "@/lib/types";
 
 const CUSTOM_KEY = "kbc-custom-questions";
 const SETTINGS_KEY = "kbc-last-settings";
+const SEEN_KEY = "kbc-seen-questions";
+const SEEN_FFF_KEY = "kbc-seen-fff";
 
 /** How long the host waits between polls (ms) in each phase. */
 function hostPollDelay(g: GameState): number {
@@ -64,6 +70,13 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
     return k;
   });
   const [custom, setCustom] = useState<Question[]>(() => load(CUSTOM_KEY, []));
+  const [seen, setSeen] = useState<string[]>(() => load(SEEN_KEY, []));
+  const [seenFFF, setSeenFFF] = useState<string[]>(() => load(SEEN_FFF_KEY, []));
+  const [suggestions, setSuggestions] = useState<Suggestion[]>([]);
+  const [showSuggestions, setShowSuggestions] = useState(false);
+  const [addingQuestion, setAddingQuestion] = useState(false);
+  const handledSuggestions = useRef(new Set<string>());
+  const suggestionCount = useRef(0);
   const [players, setPlayers] = useState<Player[]>([]);
   const [answers, setAnswers] = useState<Record<string, FFFSubmission>>({});
   const [photos, setPhotos] = useState<Record<string, string>>({});
@@ -96,6 +109,8 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
     save(SETTINGS_KEY, game.settings);
   }, [game, stateKey]);
   useEffect(() => save(CUSTOM_KEY, custom), [custom]);
+  useEffect(() => save(SEEN_KEY, seen), [seen]);
+  useEffect(() => save(SEEN_FFF_KEY, seenFFF), [seenFFF]);
   useEffect(() => {
     const t = window.setTimeout(() => setOrigin(window.location.origin), 0);
     return () => window.clearTimeout(t);
@@ -125,7 +140,7 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
     let alive = true;
     const poll = async () => {
       const t0 = Date.now();
-      const snap = await api.snapshot(code);
+      const snap = await api.snapshot(code, hostKey);
       if (!alive) return;
       if (!snap) {
         setBackend("offline");
@@ -134,6 +149,10 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
       setBackend(snap.backend);
       setPlayers(snap.players);
       setAnswers(snap.answers);
+      const sugs = (snap.suggestions ?? []).filter((x) => !handledSuggestions.current.has(x.id));
+      if (sugs.length > suggestionCount.current) sfx().join();
+      suggestionCount.current = sugs.length;
+      setSuggestions(sugs);
 
       const cur = gameRef.current;
       const skew = Math.round((t0 + Date.now()) / 2 - snap.now);
@@ -196,9 +215,16 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
 
   const contestantPhoto = game.contestant ? (game.contestant.photo ?? photos[game.contestant.id] ?? null) : null;
 
+  const ctx: G.QuestionCtx = { custom, seen };
+  /** Remember every question shown so later games on this device prefer fresh ones. */
+  const markSeen = (st: GameState) => {
+    const id = st.q?.question.id;
+    if (id) setSeen((prev) => (prev[prev.length - 1] === id ? prev : rememberSeen(prev, [id])));
+  };
+
   const startWith = (c: { id: string; name: string; city: string; photo?: string }) => {
     sfx().unlock();
-    update((s) => G.startGame(s, c, custom));
+    markSeen(update((s) => G.startGame(s, c, ctx)));
     sfx().join();
   };
 
@@ -211,7 +237,9 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
     sfx().unlock();
     await api.clearAnswers(code, hostKey);
     const usedFFF = gameRef.current.fff?.questions.map((q) => q.id) ?? [];
-    update((s) => G.startFFF(s, usedFFF));
+    const next = update((s) => G.startFFF(s, usedFFF, seenFFF));
+    const ids = next.fff?.questions.map((q) => q.id) ?? [];
+    setSeenFFF((prev) => rememberSeen(prev, ids, 200));
     sfx().fanfare();
   };
 
@@ -234,7 +262,7 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
         update(G.fiftyFifty);
         sfx().whoosh();
       } else if (k === "flip") {
-        update((s) => G.flipQuestion(s, custom));
+        markSeen(update((s) => G.flipQuestion(s, ctx)));
         sfx().flip();
       } else if (k === "doubleDip") {
         update(G.doubleDip);
@@ -256,7 +284,7 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
       } else if (result === "wrong" || result === "retry") sfx().wrong();
     },
     onUnlock: () => update(G.unlock),
-    onNext: () => update((s) => G.nextQuestion(s, custom)),
+    onNext: () => markSeen(update((s) => G.nextQuestion(s, ctx))),
     onWalk: () => {
       update(G.walkAway);
       if (gameRef.current.outcome?.prize) sfx().fanfare();
@@ -273,6 +301,19 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
     },
     onAskRoomEnd: () => update(G.endAskRoom),
     onHint: (h) => update((s) => G.setHint(s, h)),
+  };
+
+  const resolveSuggestion = (sg: Suggestion, approve: boolean) => {
+    handledSuggestions.current.add(sg.id);
+    setSuggestions((prev) => prev.filter((x) => x.id !== sg.id));
+    if (approve) setCustom((prev) => [...prev.filter((q) => q.id !== sg.question.id), { ...sg.question, by: sg.by }]);
+    void api.suggestionDone(code, hostKey, sg.id);
+  };
+
+  const addOwnQuestion = async (d: QuestionDraft): Promise<string | null> => {
+    const q: Question = { id: `custom-${randomId(8)}`, ...d, by: game.settings.hostName || undefined };
+    setCustom((prev) => [...prev, q]);
+    return null;
   };
 
   const distribute = () => {
@@ -327,6 +368,16 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
               <span className="hidden opacity-70 sm:inline">• {backend ?? "…"}</span>
               <span className="opacity-70">• {players.length} online</span>
             </span>
+          )}
+          {sync && suggestions.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowSuggestions(true)}
+              className="btn-gold flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs"
+              title="Questions suggested by your friends"
+            >
+              <Inbox className="h-3.5 w-3.5" /> {suggestions.length} suggested
+            </button>
           )}
           {game.phase !== "lobby" && (
             <button
@@ -473,7 +524,18 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
               </button>
               {showSettings && (
                 <div className="mt-5">
-                  <SettingsPanel settings={game.settings} onChange={(st) => update((s) => ({ ...s, settings: st, v: s.v + 1 }))} custom={custom} onCustom={setCustom} />
+                  <SettingsPanel
+                    settings={game.settings}
+                    onChange={(st) => update((s) => ({ ...s, settings: st, v: s.v + 1 }))}
+                    custom={custom}
+                    onCustom={setCustom}
+                    seen={seen}
+                    onResetSeen={() => {
+                      setSeen([]);
+                      setSeenFFF([]);
+                    }}
+                    onAddQuestion={() => setAddingQuestion(true)}
+                  />
                 </div>
               )}
             </div>
@@ -514,6 +576,10 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
                   Share the link — players appear here as they join.
                 </p>
               )}
+              <p className="mt-4 flex items-start gap-2 text-xs text-violet-200/60">
+                <Inbox className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold-400" />
+                Friends can tap “Suggest a question” on their phones. You approve each one before it enters your pool.
+              </p>
             </aside>
           )}
         </main>
@@ -567,6 +633,23 @@ export default function HostApp({ code, mode }: { code: string; mode: Mode }) {
           photo={contestantPhoto}
           hostName={game.settings.hostName}
           onClose={closeCelebration}
+        />
+      )}
+      {showSuggestions && (
+        <SuggestionsModal
+          suggestions={suggestions}
+          onApprove={(sg) => resolveSuggestion(sg, true)}
+          onReject={(sg) => resolveSuggestion(sg, false)}
+          onClose={() => setShowSuggestions(false)}
+        />
+      )}
+      {addingQuestion && (
+        <QuestionForm
+          title="Add your own question"
+          intro="Saved to the question pool on this device and mixed into future games at the difficulty you pick."
+          submitLabel="Add to my question pool"
+          onSubmit={addOwnQuestion}
+          onCancel={() => setAddingQuestion(false)}
         />
       )}
       {cheque && game.contestant && game.outcome && (

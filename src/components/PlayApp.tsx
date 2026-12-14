@@ -1,6 +1,6 @@
 "use client";
 
-import { Camera, Loader2, LogIn, MapPin, Wifi, WifiOff } from "lucide-react";
+import { Camera, Lightbulb, Loader2, LogIn, MapPin, Wifi, WifiOff } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { CelebrationOverlay } from "./Celebration";
 import { ChequeModal } from "./Cheque";
@@ -8,10 +8,11 @@ import { EndScreen } from "./EndScreen";
 import { FFFPlayer, FFFResultsView, pickFFFWinner } from "./FFF";
 import { FaceBadge } from "./FaceBadge";
 import { GameStage } from "./GameStage";
+import { QuestionForm } from "./QuestionForm";
 import { Logo } from "./Logo";
 import { SoundControls } from "./SoundControls";
 import { UpiOverlay } from "./UpiOverlay";
-import { api, fileToSmallDataUrl, load, randomId, save } from "@/lib/client";
+import { api, fileToSmallDataUrl, load, randomId, save, type QuestionDraft } from "@/lib/client";
 import { sfx } from "@/lib/sound";
 import type { FFFAnswer, Phase, Player, RoomSnapshot } from "@/lib/types";
 
@@ -45,6 +46,7 @@ export default function PlayApp({ code }: { code: string }) {
   const [photos, setPhotos] = useState<Record<string, string>>({});
   const [dismissed, setDismissed] = useState<number | null>(null);
   const [cheque, setCheque] = useState(false);
+  const [suggesting, setSuggesting] = useState(false);
   const fetching = useRef(new Set<string>());
   const lastCeleb = useRef<number | null>(null);
   const lastStatus = useRef<string | null>(null);
@@ -155,6 +157,12 @@ export default function PlayApp({ code }: { code: string }) {
     void api.fff(code, me.id, { round: state.fff.round, answers, done });
   };
 
+  const suggest = async (d: QuestionDraft): Promise<string | null> => {
+    if (!me) return "Join the room first";
+    const r = await api.suggest(code, me.id, me.name, d);
+    return r.ok ? null : (r.error ?? "Could not send — try again");
+  };
+
   const onGuestLock = (option: number) => {
     if (!me || !state?.q) return;
     void api.intent(code, { nonce: randomId(10), qid: state.q.question.id, option, playerId: me.id });
@@ -244,7 +252,13 @@ export default function PlayApp({ code }: { code: string }) {
       </header>
 
       {!state || state.phase === "lobby" ? (
-        <Lobby players={snap?.players ?? []} meId={me.id} hostReady={Boolean(state)} onEdit={() => setMe(null)} />
+        <Lobby
+          players={snap?.players ?? []}
+          meId={me.id}
+          hostReady={Boolean(state)}
+          onEdit={() => setMe(null)}
+          onSuggest={() => setSuggesting(true)}
+        />
       ) : state.phase === "fff" && state.fff ? (
         fffDone ? (
           <div className="panel mx-auto mt-10 max-w-md rounded-2xl p-6 text-center">
@@ -274,8 +288,22 @@ export default function PlayApp({ code }: { code: string }) {
       ) : state.phase === "playing" ? (
         <GameStage state={state} photo={contestantPhoto} offset={offset} onGuestLock={onGuestLock} isContestant={isContestant} />
       ) : state.phase === "ended" ? (
-        <EndScreen state={state} photo={contestantPhoto} onCheque={isContestant ? () => setCheque(true) : undefined} />
+        <>
+          <EndScreen state={state} photo={contestantPhoto} onCheque={isContestant ? () => setCheque(true) : undefined} />
+          <SuggestButton onClick={() => setSuggesting(true)} />
+        </>
       ) : null}
+      {state?.phase === "fff-results" && <SuggestButton onClick={() => setSuggesting(true)} />}
+
+      {suggesting && (
+        <QuestionForm
+          title="Suggest a question"
+          intro="Stump your friends! The host reviews it, and if approved it can appear in a future game with your name on it."
+          submitLabel="Send to host"
+          onSubmit={suggest}
+          onCancel={() => setSuggesting(false)}
+        />
+      )}
 
       {celeb && celeb.kind !== "payout" && state?.contestant && (
         <CelebrationOverlay celebration={celeb} name={state.contestant.name} photo={contestantPhoto} onClose={() => setDismissed(celeb.at)} />
@@ -304,7 +332,29 @@ export default function PlayApp({ code }: { code: string }) {
   );
 }
 
-function Lobby({ players, meId, hostReady, onEdit }: { players: Player[]; meId: string; hostReady: boolean; onEdit: () => void }) {
+function SuggestButton({ onClick }: { onClick: () => void }) {
+  return (
+    <div className="mt-2 flex justify-center px-4">
+      <button type="button" onClick={onClick} className="btn-ghost flex items-center gap-2 rounded-full px-5 py-2.5 text-sm">
+        <Lightbulb className="h-4 w-4 text-gold-300" /> Suggest a question
+      </button>
+    </div>
+  );
+}
+
+function Lobby({
+  players,
+  meId,
+  hostReady,
+  onEdit,
+  onSuggest,
+}: {
+  players: Player[];
+  meId: string;
+  hostReady: boolean;
+  onEdit: () => void;
+  onSuggest: () => void;
+}) {
   return (
     <div className="mx-auto max-w-md space-y-5 px-4 pt-6 text-center">
       <div className="panel rounded-3xl p-6">
@@ -317,6 +367,11 @@ function Lobby({ players, meId, hostReady, onEdit }: { players: Player[]; meId: 
           Edit my name / photo
         </button>
       </div>
+      {hostReady && (
+        <button type="button" onClick={onSuggest} className="btn-ghost mx-auto flex items-center gap-2 rounded-full px-5 py-2.5 text-sm">
+          <Lightbulb className="h-4 w-4 text-gold-300" /> While you wait: suggest a question
+        </button>
+      )}
       <div className="panel rounded-3xl p-4 text-left">
         <p className="mb-2 text-xs uppercase tracking-widest text-gold-400">Contestants ({players.length})</p>
         <ul className="flex flex-wrap gap-2">

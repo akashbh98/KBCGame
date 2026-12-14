@@ -12,6 +12,12 @@ import type {
   TimerSetting,
 } from "./types";
 
+/** What the question engine needs from the host device: custom questions + history of shown ids. */
+export interface QuestionCtx {
+  custom: Question[];
+  seen: string[];
+}
+
 export const FFF_COUNT = 3;
 export const FFF_SECONDS_PER_Q = 25;
 
@@ -78,7 +84,7 @@ function withQuestion(s: GameState, question: Question, level: number): GameStat
   };
 }
 
-export function startGame(s: GameState, contestant: Contestant, custom: Question[]): GameState {
+export function startGame(s: GameState, contestant: Contestant, ctx: QuestionCtx): GameState {
   const base: GameState = {
     ...s,
     phase: "playing",
@@ -87,15 +93,15 @@ export function startGame(s: GameState, contestant: Contestant, custom: Question
     outcome: null,
     pastContestants: s.pastContestants.includes(contestant.id) ? s.pastContestants : [...s.pastContestants, contestant.id],
   };
-  const q = pickQuestion({ level: 0, totalLevels: s.settings.levels, region: s.settings.region, used: s.usedIds, custom });
+  const q = pickQuestion({ level: 0, totalLevels: s.settings.levels, region: s.settings.region, used: s.usedIds, ...ctx });
   return bump(withQuestion(base, q, 0));
 }
 
-export function nextQuestion(s: GameState, custom: Question[]): GameState {
+export function nextQuestion(s: GameState, ctx: QuestionCtx): GameState {
   if (!s.q) return s;
   const level = s.q.level + 1;
   if (level >= s.settings.levels) return s;
-  const q = pickQuestion({ level, totalLevels: s.settings.levels, region: s.settings.region, used: s.usedIds, custom });
+  const q = pickQuestion({ level, totalLevels: s.settings.levels, region: s.settings.region, used: s.usedIds, ...ctx });
   return bump(withQuestion(s, q, level));
 }
 
@@ -196,7 +202,7 @@ export function fiftyFifty(s: GameState): GameState {
   return bump({ ...s, lifelines: { ...s.lifelines, fifty: true }, q: { ...s.q, eliminated: wrong.slice(0, 2) } });
 }
 
-export function flipQuestion(s: GameState, custom: Question[]): GameState {
+export function flipQuestion(s: GameState, ctx: QuestionCtx): GameState {
   if (lifelinesLocked(s) || s.lifelines.flip || !s.q) return s;
   const cur = s.q.question;
   const q = pickQuestion({
@@ -204,7 +210,7 @@ export function flipQuestion(s: GameState, custom: Question[]): GameState {
     totalLevels: s.settings.levels,
     region: s.settings.region,
     used: s.usedIds,
-    custom,
+    ...ctx,
     excludeId: cur.id,
     preferRegional: Boolean(cur.region),
   });
@@ -265,13 +271,13 @@ export function expireTimer(s: GameState): GameState {
 
 /* ------------------------------ FFF ------------------------------ */
 
-export function startFFF(s: GameState, usedFFF: string[]): GameState {
+export function startFFF(s: GameState, usedFFF: string[], seenFFF: string[] = []): GameState {
   return bump({
     ...s,
     phase: "fff",
     fff: {
       round: (s.fff?.round ?? 0) + 1,
-      questions: pickFFF(FFF_COUNT, usedFFF),
+      questions: pickFFF(FFF_COUNT, usedFFF, seenFFF),
       startedAt: Date.now(),
       perQuestionSec: FFF_SECONDS_PER_Q,
     },

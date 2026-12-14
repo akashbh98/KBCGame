@@ -1,8 +1,8 @@
 "use client";
 
-import { FileJson, RotateCcw, ShieldCheck, Upload } from "lucide-react";
+import { Download, FileJson, History, Plus, RotateCcw, ShieldCheck, Upload } from "lucide-react";
 import { useRef, useState } from "react";
-import { CUSTOM_TEMPLATE, bankStats, parseCustomQuestions } from "@/lib/questions";
+import { CUSTOM_TEMPLATE, bankStats, parseCustomQuestions, totalQuestionIds } from "@/lib/questions";
 import { REGIONS } from "@/lib/regions";
 import { CASH_REWARDS_12, CASH_REWARDS_15, REWARD_PRESETS, defaultRewards, defaultSafeHavens } from "@/lib/rewards";
 import type { Question, Settings } from "@/lib/types";
@@ -13,9 +13,12 @@ interface Props {
   custom: Question[];
   onCustom: (q: Question[]) => void;
   locked?: boolean;
+  seen: string[];
+  onResetSeen: () => void;
+  onAddQuestion: () => void;
 }
 
-export function SettingsPanel({ settings, onChange, custom, onCustom, locked = false }: Props) {
+export function SettingsPanel({ settings, onChange, custom, onCustom, locked = false, seen, onResetSeen, onAddQuestion }: Props) {
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<string | null>(null);
   const stats = bankStats();
@@ -49,14 +52,24 @@ export function SettingsPanel({ settings, onChange, custom, onCustom, locked = f
     if (fileRef.current) fileRef.current.value = "";
   };
 
-  const downloadTemplate = () => {
-    const blob = new Blob([CUSTOM_TEMPLATE], { type: "application/json" });
+  const downloadJson = (text: string, name: string) => {
+    const blob = new Blob([text], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = "hot-seat-questions-template.json";
+    a.download = name;
     a.click();
     URL.revokeObjectURL(a.href);
   };
+  const downloadTemplate = () => downloadJson(CUSTOM_TEMPLATE, "hot-seat-questions-template.json");
+  const exportPool = () =>
+    downloadJson(
+      JSON.stringify(custom.map(({ q, options, answer, tier, category, fact, by }) => ({ q, options, answer, tier, category, fact, by })), null, 2),
+      "hot-seat-my-questions.json",
+    );
+
+  const all = totalQuestionIds(custom);
+  const seenSet = new Set(seen);
+  const fresh = all.filter((id) => !seenSet.has(id)).length;
 
   return (
     <fieldset disabled={locked} className="space-y-6 disabled:opacity-60">
@@ -90,7 +103,7 @@ export function SettingsPanel({ settings, onChange, custom, onCustom, locked = f
 
       <div className="space-y-1.5">
         <span className="text-xs uppercase tracking-widest text-gold-400">Contestant region / local trivia</span>
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
           {REGIONS.map((r) => (
             <button
               key={r.id}
@@ -180,7 +193,19 @@ export function SettingsPanel({ settings, onChange, custom, onCustom, locked = f
             {stats.general} curated • {stats.regional} local • {stats.fff} fastest-finger • {custom.length} custom
           </span>
         </div>
+        <p className="flex items-center gap-1.5 text-xs text-violet-200/80">
+          <History className="h-3.5 w-3.5 text-gold-400" />
+          {fresh} of {all.length} questions not yet played on this device — fresh ones are picked first.
+          {seen.length > 0 && (
+            <button type="button" onClick={onResetSeen} className="ml-1 text-gold-300 underline">
+              Reset history
+            </button>
+          )}
+        </p>
         <div className="flex flex-wrap gap-2">
+          <button type="button" onClick={onAddQuestion} className="btn-gold flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs">
+            <Plus className="h-3.5 w-3.5" /> Add a question
+          </button>
           <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" onChange={(e) => void onFile(e.target.files?.[0])} />
           <button type="button" onClick={() => fileRef.current?.click()} className="btn-ghost flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs">
             <Upload className="h-3.5 w-3.5" /> Upload custom JSON
@@ -188,6 +213,11 @@ export function SettingsPanel({ settings, onChange, custom, onCustom, locked = f
           <button type="button" onClick={downloadTemplate} className="btn-ghost flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs">
             <FileJson className="h-3.5 w-3.5" /> Template
           </button>
+          {custom.length > 0 && (
+            <button type="button" onClick={exportPool} className="btn-ghost flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs">
+              <Download className="h-3.5 w-3.5" /> Export my questions
+            </button>
+          )}
           {custom.length > 0 && (
             <button type="button" onClick={() => onCustom([])} className="btn-ghost rounded-full px-3 py-1.5 text-xs text-red-300">
               Clear custom

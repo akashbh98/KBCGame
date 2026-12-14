@@ -8,6 +8,10 @@ export const REGIONS: { id: RegionId; label: string; blurb: string }[] = [
   { id: "delhi", label: "Delhi", blurb: "Capital history & monuments" },
   { id: "jaipur", label: "Jaipur", blurb: "The Pink City" },
   { id: "mumbai", label: "Mumbai", blurb: "Seven islands to megacity" },
+  { id: "lucknow", label: "Lucknow", blurb: "Nawabs, Imambaras, Chikankari" },
+  { id: "kolkata", label: "Kolkata", blurb: "Hooghly, metro & museums" },
+  { id: "bengaluru", label: "Bengaluru", blurb: "Garden city & ISRO" },
+  { id: "hyderabad", label: "Hyderabad", blurb: "Charminar & Golconda" },
 ];
 
 export function regionLabel(id: RegionId): string {

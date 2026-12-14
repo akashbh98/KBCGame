@@ -1,64 +1,1127 @@
 {
-  "varanasi": [
-    {"id":"vns-1","tier":1,"category":"Local","q":"Varanasi is situated on the banks of which river?","options":["Yamuna","Ganga","Gomti","Saryu"],"answer":1},
-    {"id":"vns-2","tier":2,"category":"Local","q":"The name 'Varanasi' is believed to come from which two streams that meet the Ganga here?","options":["Varuna and Assi","Gomti and Saryu","Son and Ken","Betwa and Chambal"],"answer":0},
-    {"id":"vns-3","tier":2,"category":"Local","q":"Sarnath, near Varanasi, is famous as the place where:","options":["Buddha gave his first sermon","Mahavira was born","Ashoka was crowned","Buddha attained enlightenment"],"answer":0,"fact":"Buddha attained enlightenment at Bodh Gaya and gave his first sermon at Sarnath."},
-    {"id":"vns-4","tier":3,"category":"Local","q":"Banaras Hindu University (BHU) was founded in 1916 by:","options":["Syed Ahmad Khan","Madan Mohan Malaviya","Gopal Krishna Gokhale","Rabindranath Tagore"],"answer":1},
-    {"id":"vns-5","tier":3,"category":"Local","q":"Varanasi's grand evening Ganga Aarti is most famously held at which ghat?","options":["Manikarnika Ghat","Dashashwamedh Ghat","Har Ki Pauri","Triveni Ghat"],"answer":1,"fact":"Har Ki Pauri is in Haridwar, not Varanasi."},
-    {"id":"vns-6","tier":4,"category":"Local","q":"As per Census 2011, Varanasi city's population fell in which bracket?","options":["Under 5 lakh","5–10 lakh","10–15 lakh","15–25 lakh"],"answer":2,"fact":"Varanasi Municipal Corporation recorded roughly 12 lakh people in 2011."},
-    {"id":"vns-7","tier":4,"category":"Local","q":"The Lion Capital of Ashoka, which became India's national emblem, was found at:","options":["Sanchi","Sarnath","Bodh Gaya","Kushinagar"],"answer":1},
-    {"id":"vns-8","tier":5,"category":"Local","q":"Which fort-palace of the Kashi Naresh stands on the Ganga's eastern bank, opposite Varanasi's ghats?","options":["Chunar Fort","Ramnagar Fort","Allahabad Fort","Jhansi Fort"],"answer":1},
-    {"id":"vns-9","tier":5,"category":"Local","q":"Which 15th-century poet-saint, traditionally said to be born in Varanasi, is famous for his dohas?","options":["Kabir","Surdas","Mirabai","Tukaram"],"answer":0}
-  ],
-  "muzaffarnagar": [
-    {"id":"mzn-1","tier":1,"category":"Local","q":"Muzaffarnagar is a district in which state?","options":["Haryana","Uttar Pradesh","Uttarakhand","Punjab"],"answer":1},
-    {"id":"mzn-2","tier":2,"category":"Local","q":"Muzaffarnagar's mandi is counted among Asia's largest markets for:","options":["Jaggery (gur)","Tea","Cotton","Saffron"],"answer":0,"fact":"The surrounding sugarcane belt feeds a huge gur and khandsari trade."},
-    {"id":"mzn-3","tier":2,"category":"Local","q":"Roughly how far is Muzaffarnagar from Delhi by road?","options":["About 50 km","About 125 km","About 300 km","About 500 km"],"answer":1},
-    {"id":"mzn-4","tier":3,"category":"Local","q":"Muzaffarnagar lies in the fertile land between the Ganga and the Yamuna, called the:","options":["Delta","Doab","Terai","Plateau"],"answer":1,"fact":"'Doab' means 'two waters' — land between two rivers."},
-    {"id":"mzn-5","tier":4,"category":"Local","q":"At Shukratal on the Ganga (Muzaffarnagar district), Sage Shukdev is believed to have narrated which text to King Parikshit?","options":["Ramayana","Bhagavata Purana","Mahabharata","Gita Govinda"],"answer":1},
-    {"id":"mzn-6","tier":4,"category":"Local","q":"In which year was Shamli district carved out of Muzaffarnagar district?","options":["2001","2006","2011","2016"],"answer":2},
-    {"id":"mzn-7","tier":5,"category":"Local","q":"Muzaffarnagar district falls under which administrative division of Uttar Pradesh?","options":["Meerut","Saharanpur","Moradabad","Agra"],"answer":1}
-  ],
-  "chandigarh": [
-    {"id":"chd-1","tier":1,"category":"Local","q":"Chandigarh is the shared capital of which two states?","options":["Punjab and Haryana","Punjab and Himachal Pradesh","Haryana and Rajasthan","Haryana and Delhi"],"answer":0},
-    {"id":"chd-2","tier":2,"category":"Local","q":"Chandigarh's famous Rock Garden was created by:","options":["Nek Chand","Le Corbusier","Charles Correa","Satish Gujral"],"answer":0,"fact":"Nek Chand built it secretly from industrial and urban waste."},
-    {"id":"chd-3","tier":2,"category":"Local","q":"Administratively, Chandigarh is a:","options":["State","Union Territory","District of Punjab","District of Haryana"],"answer":1},
-    {"id":"chd-4","tier":3,"category":"Local","q":"Which architect is best known for planning Chandigarh?","options":["Edwin Lutyens","Le Corbusier","Frank Lloyd Wright","Laurie Baker"],"answer":1},
-    {"id":"chd-5","tier":3,"category":"Local","q":"Which man-made lake lies at the foot of the Shivalik hills in Chandigarh?","options":["Sukhna Lake","Dal Lake","Naini Lake","Lake Pichola"],"answer":0},
-    {"id":"chd-6","tier":4,"category":"Local","q":"What is the approximate area of the Union Territory of Chandigarh?","options":["About 45 sq km","About 114 sq km","About 400 sq km","About 1,480 sq km"],"answer":1},
-    {"id":"chd-7","tier":4,"category":"Local","q":"Which monument is the official emblem of Chandigarh?","options":["Open Hand Monument","Rock Garden Gate","Tower of Shadows","Geometric Hill"],"answer":0},
-    {"id":"chd-8","tier":5,"category":"Local","q":"In which year was Chandigarh's Capitol Complex inscribed as a UNESCO World Heritage Site?","options":["2004","2010","2016","2021"],"answer":2},
-    {"id":"chd-9","tier":5,"category":"Local","q":"Chandigarh takes its name from a temple dedicated to which goddess?","options":["Chandi","Kali","Mansa Devi","Naina Devi"],"answer":0}
-  ],
-  "delhi": [
-    {"id":"del-1","tier":1,"category":"Local","q":"Which river flows through Delhi?","options":["Ganga","Yamuna","Sutlej","Chambal"],"answer":1},
-    {"id":"del-2","tier":2,"category":"Local","q":"The Red Fort in Delhi was built by:","options":["Akbar","Shah Jahan","Humayun","Aurangzeb"],"answer":1},
-    {"id":"del-3","tier":2,"category":"Local","q":"India Gate honours Indian soldiers who died mainly in:","options":["The 1857 Revolt","World War I","World War II","The 1971 war"],"answer":1},
-    {"id":"del-4","tier":3,"category":"Local","q":"In which year was it announced that India's capital would move from Calcutta to Delhi?","options":["1857","1905","1911","1931"],"answer":2},
-    {"id":"del-5","tier":3,"category":"Local","q":"The Delhi Metro began passenger service in which year?","options":["1998","2002","2006","2010"],"answer":1},
-    {"id":"del-6","tier":4,"category":"Local","q":"Construction of the Qutub Minar was started by:","options":["Iltutmish","Qutb-ud-din Aibak","Alauddin Khalji","Balban"],"answer":1,"fact":"Aibak began it; his successor Iltutmish added more storeys."},
-    {"id":"del-7","tier":4,"category":"Local","q":"What is the approximate area of the National Capital Territory of Delhi?","options":["About 114 sq km","About 600 sq km","About 1,484 sq km","About 4,000 sq km"],"answer":2},
-    {"id":"del-8","tier":5,"category":"Local","q":"New Delhi was formally inaugurated as the capital in which year?","options":["1911","1921","1931","1947"],"answer":2},
-    {"id":"del-9","tier":5,"category":"Local","q":"Which Delhi monument was the first garden-tomb on the Indian subcontinent?","options":["Safdarjung's Tomb","Humayun's Tomb","Lodhi Tomb","Tomb of Iltutmish"],"answer":1}
-  ],
-  "jaipur": [
-    {"id":"jpr-1","tier":1,"category":"Local","q":"Jaipur is popularly known as the:","options":["Blue City","Golden City","Pink City","City of Lakes"],"answer":2},
-    {"id":"jpr-2","tier":2,"category":"Local","q":"Jaipur's five-storey 'Palace of Winds' with hundreds of small windows is called:","options":["Hawa Mahal","Jal Mahal","City Palace","Amer Fort"],"answer":0},
-    {"id":"jpr-3","tier":3,"category":"Local","q":"Jaipur was founded in 1727 by:","options":["Raja Man Singh I","Sawai Jai Singh II","Maharana Pratap","Prithviraj Chauhan"],"answer":1},
-    {"id":"jpr-4","tier":3,"category":"Local","q":"Jantar Mantar in Jaipur is a collection of:","options":["Royal tombs","Astronomical instruments","Stepwells","Temples"],"answer":1},
-    {"id":"jpr-5","tier":4,"category":"Local","q":"Jaipur's buildings were painted pink in 1876 to welcome:","options":["Queen Victoria","The Prince of Wales","Lord Curzon","King George V"],"answer":1},
-    {"id":"jpr-6","tier":4,"category":"Local","q":"Which architect planned Jaipur's grid using Vastu Shastra principles?","options":["Vidyadhar Bhattacharya","Ustad Ahmad Lahori","Edwin Lutyens","Charles Correa"],"answer":0},
-    {"id":"jpr-7","tier":5,"category":"Local","q":"In which year was the walled city of Jaipur declared a UNESCO World Heritage Site?","options":["2010","2014","2019","2023"],"answer":2,"fact":"Jantar Mantar got UNESCO status earlier, in 2010."}
-  ],
-  "mumbai": [
-    {"id":"mum-1","tier":1,"category":"Local","q":"Mumbai is the capital of which state?","options":["Gujarat","Goa","Maharashtra","Karnataka"],"answer":2},
-    {"id":"mum-2","tier":2,"category":"Local","q":"The Gateway of India looks out over which sea?","options":["Bay of Bengal","Arabian Sea","Red Sea","Andaman Sea"],"answer":1},
-    {"id":"mum-3","tier":2,"category":"Local","q":"Mumbai was originally formed from how many islands?","options":["Three","Five","Seven","Twelve"],"answer":2},
-    {"id":"mum-4","tier":3,"category":"Local","q":"India's first passenger train (1853) ran from Bori Bunder in Mumbai to:","options":["Pune","Thane","Kalyan","Surat"],"answer":1},
-    {"id":"mum-5","tier":3,"category":"Local","q":"The Gateway of India was built to commemorate the visit of:","options":["Queen Victoria","King George V and Queen Mary","Lord Mountbatten","The Prince of Wales in 1876"],"answer":1},
-    {"id":"mum-6","tier":4,"category":"Local","q":"Which Mumbai railway station is a UNESCO World Heritage Site?","options":["Churchgate","Chhatrapati Shivaji Maharaj Terminus","Mumbai Central","Dadar"],"answer":1},
-    {"id":"mum-7","tier":4,"category":"Local","q":"Which Mumbai-based exchange, founded in 1875, is Asia's oldest stock exchange?","options":["NSE","BSE","MCX","Calcutta Stock Exchange"],"answer":1},
-    {"id":"mum-8","tier":5,"category":"Local","q":"Which national park lies within Mumbai's city limits?","options":["Sanjay Gandhi National Park","Tadoba National Park","Gir National Park","Kanha National Park"],"answer":0},
-    {"id":"mum-9","tier":5,"category":"Local","q":"The rock-cut Shiva caves on an island in Mumbai harbour are the:","options":["Ajanta Caves","Ellora Caves","Elephanta Caves","Karla Caves"],"answer":2}
-  ]
+ "varanasi": [
+  {
+   "id": "vns-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Varanasi is situated on the banks of which river?",
+   "options": [
+    "Yamuna",
+    "Ganga",
+    "Gomti",
+    "Saryu"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vns-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "The name 'Varanasi' is believed to come from which two streams that meet the Ganga here?",
+   "options": [
+    "Varuna and Assi",
+    "Gomti and Saryu",
+    "Son and Ken",
+    "Betwa and Chambal"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "vns-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Sarnath, near Varanasi, is famous as the place where:",
+   "options": [
+    "Buddha gave his first sermon",
+    "Mahavira was born",
+    "Ashoka was crowned",
+    "Buddha attained enlightenment"
+   ],
+   "answer": 0,
+   "fact": "Buddha attained enlightenment at Bodh Gaya and gave his first sermon at Sarnath."
+  },
+  {
+   "id": "vns-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "Banaras Hindu University (BHU) was founded in 1916 by:",
+   "options": [
+    "Syed Ahmad Khan",
+    "Madan Mohan Malaviya",
+    "Gopal Krishna Gokhale",
+    "Rabindranath Tagore"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vns-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "Varanasi's grand evening Ganga Aarti is most famously held at which ghat?",
+   "options": [
+    "Manikarnika Ghat",
+    "Dashashwamedh Ghat",
+    "Har Ki Pauri",
+    "Triveni Ghat"
+   ],
+   "answer": 1,
+   "fact": "Har Ki Pauri is in Haridwar, not Varanasi."
+  },
+  {
+   "id": "vns-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "As per Census 2011, Varanasi city's population fell in which bracket?",
+   "options": [
+    "Under 5 lakh",
+    "5–10 lakh",
+    "10–15 lakh",
+    "15–25 lakh"
+   ],
+   "answer": 2,
+   "fact": "Varanasi Municipal Corporation recorded roughly 12 lakh people in 2011."
+  },
+  {
+   "id": "vns-7",
+   "tier": 4,
+   "category": "Local",
+   "q": "The Lion Capital of Ashoka, which became India's national emblem, was found at:",
+   "options": [
+    "Sanchi",
+    "Sarnath",
+    "Bodh Gaya",
+    "Kushinagar"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vns-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "Which fort-palace of the Kashi Naresh stands on the Ganga's eastern bank, opposite Varanasi's ghats?",
+   "options": [
+    "Chunar Fort",
+    "Ramnagar Fort",
+    "Allahabad Fort",
+    "Jhansi Fort"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "vns-9",
+   "tier": 5,
+   "category": "Local",
+   "q": "Which 15th-century poet-saint, traditionally said to be born in Varanasi, is famous for his dohas?",
+   "options": [
+    "Kabir",
+    "Surdas",
+    "Mirabai",
+    "Tukaram"
+   ],
+   "answer": 0
+  }
+ ],
+ "muzaffarnagar": [
+  {
+   "id": "mzn-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Muzaffarnagar is a district in which state?",
+   "options": [
+    "Haryana",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "Punjab"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mzn-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "Muzaffarnagar's mandi is counted among Asia's largest markets for:",
+   "options": [
+    "Jaggery (gur)",
+    "Tea",
+    "Cotton",
+    "Saffron"
+   ],
+   "answer": 0,
+   "fact": "The surrounding sugarcane belt feeds a huge gur and khandsari trade."
+  },
+  {
+   "id": "mzn-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Roughly how far is Muzaffarnagar from Delhi by road?",
+   "options": [
+    "About 50 km",
+    "About 125 km",
+    "About 300 km",
+    "About 500 km"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mzn-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "Muzaffarnagar lies in the fertile land between the Ganga and the Yamuna, called the:",
+   "options": [
+    "Delta",
+    "Doab",
+    "Terai",
+    "Plateau"
+   ],
+   "answer": 1,
+   "fact": "'Doab' means 'two waters' — land between two rivers."
+  },
+  {
+   "id": "mzn-5",
+   "tier": 4,
+   "category": "Local",
+   "q": "At Shukratal on the Ganga (Muzaffarnagar district), Sage Shukdev is believed to have narrated which text to King Parikshit?",
+   "options": [
+    "Ramayana",
+    "Bhagavata Purana",
+    "Mahabharata",
+    "Gita Govinda"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mzn-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "In which year was Shamli district carved out of Muzaffarnagar district?",
+   "options": [
+    "2001",
+    "2006",
+    "2011",
+    "2016"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "mzn-7",
+   "tier": 5,
+   "category": "Local",
+   "q": "Muzaffarnagar district falls under which administrative division of Uttar Pradesh?",
+   "options": [
+    "Meerut",
+    "Saharanpur",
+    "Moradabad",
+    "Agra"
+   ],
+   "answer": 1
+  }
+ ],
+ "chandigarh": [
+  {
+   "id": "chd-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Chandigarh is the shared capital of which two states?",
+   "options": [
+    "Punjab and Haryana",
+    "Punjab and Himachal Pradesh",
+    "Haryana and Rajasthan",
+    "Haryana and Delhi"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "chd-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "Chandigarh's famous Rock Garden was created by:",
+   "options": [
+    "Nek Chand",
+    "Le Corbusier",
+    "Charles Correa",
+    "Satish Gujral"
+   ],
+   "answer": 0,
+   "fact": "Nek Chand built it secretly from industrial and urban waste."
+  },
+  {
+   "id": "chd-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Administratively, Chandigarh is a:",
+   "options": [
+    "State",
+    "Union Territory",
+    "District of Punjab",
+    "District of Haryana"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "chd-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "Which architect is best known for planning Chandigarh?",
+   "options": [
+    "Edwin Lutyens",
+    "Le Corbusier",
+    "Frank Lloyd Wright",
+    "Laurie Baker"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "chd-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "Which man-made lake lies at the foot of the Shivalik hills in Chandigarh?",
+   "options": [
+    "Sukhna Lake",
+    "Dal Lake",
+    "Naini Lake",
+    "Lake Pichola"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "chd-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "What is the approximate area of the Union Territory of Chandigarh?",
+   "options": [
+    "About 45 sq km",
+    "About 114 sq km",
+    "About 400 sq km",
+    "About 1,480 sq km"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "chd-7",
+   "tier": 4,
+   "category": "Local",
+   "q": "Which monument is the official emblem of Chandigarh?",
+   "options": [
+    "Open Hand Monument",
+    "Rock Garden Gate",
+    "Tower of Shadows",
+    "Geometric Hill"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "chd-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "In which year was Chandigarh's Capitol Complex inscribed as a UNESCO World Heritage Site?",
+   "options": [
+    "2004",
+    "2010",
+    "2016",
+    "2021"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "chd-9",
+   "tier": 5,
+   "category": "Local",
+   "q": "Chandigarh takes its name from a temple dedicated to which goddess?",
+   "options": [
+    "Chandi",
+    "Kali",
+    "Mansa Devi",
+    "Naina Devi"
+   ],
+   "answer": 0
+  }
+ ],
+ "delhi": [
+  {
+   "id": "del-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Which river flows through Delhi?",
+   "options": [
+    "Ganga",
+    "Yamuna",
+    "Sutlej",
+    "Chambal"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "del-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "The Red Fort in Delhi was built by:",
+   "options": [
+    "Akbar",
+    "Shah Jahan",
+    "Humayun",
+    "Aurangzeb"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "del-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "India Gate honours Indian soldiers who died mainly in:",
+   "options": [
+    "The 1857 Revolt",
+    "World War I",
+    "World War II",
+    "The 1971 war"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "del-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "In which year was it announced that India's capital would move from Calcutta to Delhi?",
+   "options": [
+    "1857",
+    "1905",
+    "1911",
+    "1931"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "del-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "The Delhi Metro began passenger service in which year?",
+   "options": [
+    "1998",
+    "2002",
+    "2006",
+    "2010"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "del-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "Construction of the Qutub Minar was started by:",
+   "options": [
+    "Iltutmish",
+    "Qutb-ud-din Aibak",
+    "Alauddin Khalji",
+    "Balban"
+   ],
+   "answer": 1,
+   "fact": "Aibak began it; his successor Iltutmish added more storeys."
+  },
+  {
+   "id": "del-7",
+   "tier": 4,
+   "category": "Local",
+   "q": "What is the approximate area of the National Capital Territory of Delhi?",
+   "options": [
+    "About 114 sq km",
+    "About 600 sq km",
+    "About 1,484 sq km",
+    "About 4,000 sq km"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "del-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "New Delhi was formally inaugurated as the capital in which year?",
+   "options": [
+    "1911",
+    "1921",
+    "1931",
+    "1947"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "del-9",
+   "tier": 5,
+   "category": "Local",
+   "q": "Which Delhi monument was the first garden-tomb on the Indian subcontinent?",
+   "options": [
+    "Safdarjung's Tomb",
+    "Humayun's Tomb",
+    "Lodhi Tomb",
+    "Tomb of Iltutmish"
+   ],
+   "answer": 1
+  }
+ ],
+ "jaipur": [
+  {
+   "id": "jpr-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Jaipur is popularly known as the:",
+   "options": [
+    "Blue City",
+    "Golden City",
+    "Pink City",
+    "City of Lakes"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "jpr-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "Jaipur's five-storey 'Palace of Winds' with hundreds of small windows is called:",
+   "options": [
+    "Hawa Mahal",
+    "Jal Mahal",
+    "City Palace",
+    "Amer Fort"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "jpr-3",
+   "tier": 3,
+   "category": "Local",
+   "q": "Jaipur was founded in 1727 by:",
+   "options": [
+    "Raja Man Singh I",
+    "Sawai Jai Singh II",
+    "Maharana Pratap",
+    "Prithviraj Chauhan"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "jpr-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "Jantar Mantar in Jaipur is a collection of:",
+   "options": [
+    "Royal tombs",
+    "Astronomical instruments",
+    "Stepwells",
+    "Temples"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "jpr-5",
+   "tier": 4,
+   "category": "Local",
+   "q": "Jaipur's buildings were painted pink in 1876 to welcome:",
+   "options": [
+    "Queen Victoria",
+    "The Prince of Wales",
+    "Lord Curzon",
+    "King George V"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "jpr-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "Which architect planned Jaipur's grid using Vastu Shastra principles?",
+   "options": [
+    "Vidyadhar Bhattacharya",
+    "Ustad Ahmad Lahori",
+    "Edwin Lutyens",
+    "Charles Correa"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "jpr-7",
+   "tier": 5,
+   "category": "Local",
+   "q": "In which year was the walled city of Jaipur declared a UNESCO World Heritage Site?",
+   "options": [
+    "2010",
+    "2014",
+    "2019",
+    "2023"
+   ],
+   "answer": 2,
+   "fact": "Jantar Mantar got UNESCO status earlier, in 2010."
+  }
+ ],
+ "mumbai": [
+  {
+   "id": "mum-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Mumbai is the capital of which state?",
+   "options": [
+    "Gujarat",
+    "Goa",
+    "Maharashtra",
+    "Karnataka"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "mum-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "The Gateway of India looks out over which sea?",
+   "options": [
+    "Bay of Bengal",
+    "Arabian Sea",
+    "Red Sea",
+    "Andaman Sea"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mum-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Mumbai was originally formed from how many islands?",
+   "options": [
+    "Three",
+    "Five",
+    "Seven",
+    "Twelve"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "mum-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "India's first passenger train (1853) ran from Bori Bunder in Mumbai to:",
+   "options": [
+    "Pune",
+    "Thane",
+    "Kalyan",
+    "Surat"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mum-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "The Gateway of India was built to commemorate the visit of:",
+   "options": [
+    "Queen Victoria",
+    "King George V and Queen Mary",
+    "Lord Mountbatten",
+    "The Prince of Wales in 1876"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mum-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "Which Mumbai railway station is a UNESCO World Heritage Site?",
+   "options": [
+    "Churchgate",
+    "Chhatrapati Shivaji Maharaj Terminus",
+    "Mumbai Central",
+    "Dadar"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mum-7",
+   "tier": 4,
+   "category": "Local",
+   "q": "Which Mumbai-based exchange, founded in 1875, is Asia's oldest stock exchange?",
+   "options": [
+    "NSE",
+    "BSE",
+    "MCX",
+    "Calcutta Stock Exchange"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "mum-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "Which national park lies within Mumbai's city limits?",
+   "options": [
+    "Sanjay Gandhi National Park",
+    "Tadoba National Park",
+    "Gir National Park",
+    "Kanha National Park"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "mum-9",
+   "tier": 5,
+   "category": "Local",
+   "q": "The rock-cut Shiva caves on an island in Mumbai harbour are the:",
+   "options": [
+    "Ajanta Caves",
+    "Ellora Caves",
+    "Elephanta Caves",
+    "Karla Caves"
+   ],
+   "answer": 2
+  }
+ ],
+ "lucknow": [
+  {
+   "id": "lko-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Lucknow is the capital of which state?",
+   "options": [
+    "Bihar",
+    "Uttar Pradesh",
+    "Madhya Pradesh",
+    "Uttarakhand"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "lko-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "Lucknow is popularly known as the:",
+   "options": [
+    "City of Nawabs",
+    "City of Lakes",
+    "City of Joy",
+    "Pink City"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "lko-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Which river flows through Lucknow?",
+   "options": [
+    "Ganga",
+    "Gomti",
+    "Yamuna",
+    "Ghaghara"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "lko-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "Lucknow's famous delicate hand-embroidery is called:",
+   "options": [
+    "Phulkari",
+    "Chikankari",
+    "Kantha",
+    "Kasuti"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "lko-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "The Bara Imambara of Lucknow was built by Nawab:",
+   "options": [
+    "Asaf-ud-Daula",
+    "Wajid Ali Shah",
+    "Saadat Ali Khan",
+    "Shuja-ud-Daula"
+   ],
+   "answer": 0,
+   "fact": "It was built in the 1780s, partly as famine-relief work."
+  },
+  {
+   "id": "lko-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "The maze of passages inside the Bara Imambara is called:",
+   "options": [
+    "Sheesh Mahal",
+    "Bhool Bhulaiya",
+    "Rumi Darwaza",
+    "Chhota Imambara"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "lko-7",
+   "tier": 4,
+   "category": "Local",
+   "q": "Which leader led the 1857 uprising in Lucknow (Awadh)?",
+   "options": [
+    "Rani Lakshmibai",
+    "Begum Hazrat Mahal",
+    "Tantia Tope",
+    "Kunwar Singh"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "lko-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "As per Census 2011, Lucknow city's population was in which bracket?",
+   "options": [
+    "10–15 lakh",
+    "15–25 lakh",
+    "25–35 lakh",
+    "50–60 lakh"
+   ],
+   "answer": 2,
+   "fact": "About 28 lakh people lived in the city in 2011."
+  }
+ ],
+ "kolkata": [
+  {
+   "id": "kol-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Kolkata is the capital of which state?",
+   "options": [
+    "Odisha",
+    "West Bengal",
+    "Assam",
+    "Bihar"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "kol-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "Kolkata is popularly called the:",
+   "options": [
+    "City of Joy",
+    "City of Nawabs",
+    "Garden City",
+    "Blue City"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "kol-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Which famous cantilever bridge spans the Hooghly in Kolkata?",
+   "options": [
+    "Vidyasagar Setu",
+    "Howrah Bridge",
+    "Pamban Bridge",
+    "Bandra–Worli Sea Link"
+   ],
+   "answer": 1,
+   "fact": "Its official name is Rabindra Setu."
+  },
+  {
+   "id": "kol-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "Which river flows through Kolkata?",
+   "options": [
+    "Damodar",
+    "Hooghly",
+    "Teesta",
+    "Mahanadi"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "kol-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "Kolkata (Calcutta) was the capital of British India until:",
+   "options": [
+    "1857",
+    "1905",
+    "1911",
+    "1947"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "kol-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "India's first metro railway opened in Kolkata in which year?",
+   "options": [
+    "1972",
+    "1984",
+    "1995",
+    "2002"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "kol-7",
+   "tier": 4,
+   "category": "Local",
+   "q": "The Asiatic Society was founded in Calcutta in 1784 by:",
+   "options": [
+    "Sir William Jones",
+    "Warren Hastings",
+    "James Prinsep",
+    "Lord Cornwallis"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "kol-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "Founded in 1814, which Kolkata museum is the oldest in India?",
+   "options": [
+    "Indian Museum",
+    "National Museum",
+    "Salar Jung Museum",
+    "Prince of Wales Museum"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "kol-9",
+   "tier": 5,
+   "category": "Local",
+   "q": "Fort William in Kolkata is the headquarters of the Indian Army's:",
+   "options": [
+    "Northern Command",
+    "Eastern Command",
+    "Southern Command",
+    "Western Command"
+   ],
+   "answer": 1
+  }
+ ],
+ "bengaluru": [
+  {
+   "id": "blr-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Bengaluru is the capital of which state?",
+   "options": [
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka",
+    "Telangana"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "blr-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "Bengaluru is often called the:",
+   "options": [
+    "Silicon Valley of India",
+    "City of Lakes",
+    "City of Nawabs",
+    "Pink City"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "blr-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Which famous botanical garden is in Bengaluru?",
+   "options": [
+    "Brindavan Gardens",
+    "Lalbagh",
+    "Shalimar Bagh",
+    "Lodhi Garden"
+   ],
+   "answer": 1,
+   "fact": "Brindavan Gardens is near Mysuru, not Bengaluru."
+  },
+  {
+   "id": "blr-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "Bengaluru was founded in 1537 by:",
+   "options": [
+    "Kempe Gowda I",
+    "Tipu Sultan",
+    "Krishnadevaraya",
+    "Hyder Ali"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "blr-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "Which space agency has its headquarters in Bengaluru?",
+   "options": [
+    "DRDO",
+    "ISRO",
+    "BARC",
+    "NASA"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "blr-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "Tipu Sultan's Summer Palace in Bengaluru is built mainly of:",
+   "options": [
+    "Teak wood",
+    "White marble",
+    "Red sandstone",
+    "Granite"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "blr-7",
+   "tier": 5,
+   "category": "Local",
+   "q": "Bengaluru stands on the Deccan Plateau at roughly what height above sea level?",
+   "options": [
+    "About 100 m",
+    "About 400 m",
+    "About 900 m",
+    "About 2,000 m"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "blr-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "The Indian Institute of Science in Bengaluru was set up with the vision and funding of:",
+   "options": [
+    "Jamsetji Tata",
+    "G. D. Birla",
+    "M. Visvesvaraya",
+    "Homi Bhabha"
+   ],
+   "answer": 0
+  }
+ ],
+ "hyderabad": [
+  {
+   "id": "hyd-1",
+   "tier": 1,
+   "category": "Local",
+   "q": "Hyderabad is the capital of which state?",
+   "options": [
+    "Andhra Pradesh",
+    "Telangana",
+    "Karnataka",
+    "Maharashtra"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "hyd-2",
+   "tier": 2,
+   "category": "Local",
+   "q": "Which four-minaret monument is the symbol of Hyderabad?",
+   "options": [
+    "Qutub Minar",
+    "Charminar",
+    "Buland Darwaza",
+    "Gol Gumbaz"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "hyd-3",
+   "tier": 2,
+   "category": "Local",
+   "q": "Hyderabad's 'twin city' is:",
+   "options": [
+    "Secunderabad",
+    "Cyberabad",
+    "Warangal",
+    "Vijayawada"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "hyd-4",
+   "tier": 3,
+   "category": "Local",
+   "q": "The Charminar (1591) was built by:",
+   "options": [
+    "Muhammad Quli Qutb Shah",
+    "Aurangzeb",
+    "Mir Osman Ali Khan",
+    "Akbar"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "hyd-5",
+   "tier": 3,
+   "category": "Local",
+   "q": "Which Hyderabad lake has a giant Buddha statue in the middle?",
+   "options": [
+    "Hussain Sagar",
+    "Osman Sagar",
+    "Dal Lake",
+    "Chilika"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "hyd-6",
+   "tier": 4,
+   "category": "Local",
+   "q": "Hyderabad State joined India in 1948 through:",
+   "options": [
+    "Operation Polo",
+    "Operation Vijay",
+    "Operation Meghdoot",
+    "Operation Blue Star"
+   ],
+   "answer": 0,
+   "fact": "Operation Vijay (1961) brought Goa into India."
+  },
+  {
+   "id": "hyd-7",
+   "tier": 4,
+   "category": "Local",
+   "q": "Which fort near Hyderabad was once famous for the diamond trade?",
+   "options": [
+    "Golconda Fort",
+    "Gwalior Fort",
+    "Chittorgarh Fort",
+    "Red Fort"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "hyd-8",
+   "tier": 5,
+   "category": "Local",
+   "q": "Hyderabad's Salar Jung Museum stands on the banks of which river?",
+   "options": [
+    "Krishna",
+    "Musi",
+    "Godavari",
+    "Tungabhadra"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "hyd-9",
+   "tier": 5,
+   "category": "Local",
+   "q": "Who was the last Nizam of Hyderabad?",
+   "options": [
+    "Mir Osman Ali Khan",
+    "Asaf Jah I",
+    "Mir Mahboob Ali Khan",
+    "Salar Jung I"
+   ],
+   "answer": 0
+  }
+ ]
 }

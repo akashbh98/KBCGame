@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
+import { normaliseQuestion } from "@/lib/questions";
 import { store } from "@/lib/store";
-import type { FFFSubmission, GameState, HotSeatIntent, RoomSnapshot } from "@/lib/types";
+import type { FFFSubmission, GameState, HotSeatIntent, RoomSnapshot, Suggestion } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
@@ -37,6 +38,11 @@ export async function GET(req: Request, ctx: { params: Promise<{ code: string }>
         .sort((a, b) => a.joinedAt - b.joinedAt),
       answers: room.answers,
       intent: room.intent,
+      // Suggested questions contain answers, so only the host gets them.
+      suggestions:
+        room.hostKey && url.searchParams.get("host") === room.hostKey
+          ? Object.values(room.suggestions).sort((a, b) => a.at - b.at)
+          : undefined,
       now: Date.now(),
       backend: store.name,
     };
@@ -52,7 +58,9 @@ type Body =
   | { type: "fff"; playerId: string; submission: FFFSubmission }
   | { type: "intent"; intent: HotSeatIntent }
   | { type: "clear-answers"; hostKey: string }
-  | { type: "kick"; hostKey: string; playerId: string };
+  | { type: "kick"; hostKey: string; playerId: string }
+  | { type: "suggest"; playerId: string; by: string; question: unknown }
+  | { type: "suggestion-done"; hostKey: string; id: string };
 
 export async function POST(req: Request, ctx: { params: Promise<{ code: string }> }) {
   const { code: raw } = await ctx.params;
@@ -119,6 +127,35 @@ export async function POST(req: Request, ctx: { params: Promise<{ code: string }
         break;
       case "kick":
         await store.removePlayer(code, clean(body.playerId, 32), body.hostKey);
+        break;
+      case "suggest": {
+        const playerId = clean(body.playerId, 32);
+        const by = clean(body.by, 30);
+        const raw = body.question as Record<string, unknown> | null;
+        if (!playerId || !by || !raw || typeof raw !== "object") return bad("Bad suggestion");
+        const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+        const q = normaliseQuestion(
+          {
+            q: clean(raw.q, 200),
+            options: Array.isArray(raw.options) ? raw.options.slice(0, 4).map((o) => clean(o, 80)) : null,
+            answer: raw.answer,
+            tier: raw.tier,
+            category: raw.category,
+            fact: clean(raw.fact, 200) || undefined,
+            by,
+          },
+          `sugg-${id}`,
+        );
+        if (!q || q.q.length < 8 || q.options.some((o) => !o) || new Set(q.options.map((o) => o.toLowerCase())).size < 4) {
+          return bad("Please fill in a question and four different options");
+        }
+        const suggestion: Suggestion = { id, playerId, by, at: Date.now(), question: { ...q, id: `sugg-${id}` } };
+        const ok = await store.writeSuggestion(code, suggestion);
+        if (!ok) return bad("Suggestion box is full for now — thanks!", 429);
+        break;
+      }
+      case "suggestion-done":
+        await store.deleteSuggestion(code, clean(body.id, 40), body.hostKey);
         break;
       default:
         return bad("Unknown action");

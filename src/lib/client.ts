@@ -1,6 +1,16 @@
 "use client";
 
-import type { FFFSubmission, GameState, HotSeatIntent, RoomSnapshot } from "./types";
+import type { Category, FFFSubmission, GameState, HotSeatIntent, RoomSnapshot, Tier } from "./types";
+
+/** A question as typed into the add/suggest form. */
+export interface QuestionDraft {
+  q: string;
+  options: [string, string, string, string];
+  answer: number;
+  tier: Tier;
+  category: Category;
+  fact?: string;
+}
 
 export function randomId(len = 10): string {
   const chars = "abcdefghijklmnopqrstuvwxyz0123456789";
@@ -49,9 +59,10 @@ async function post(code: string, body: unknown): Promise<{ ok: boolean; error?:
 }
 
 export const api = {
-  async snapshot(code: string): Promise<RoomSnapshot | null> {
+  async snapshot(code: string, hostKey?: string): Promise<RoomSnapshot | null> {
     try {
-      const res = await fetch(`/api/room/${code}`, { cache: "no-store" });
+      const qs = hostKey ? `?host=${encodeURIComponent(hostKey)}` : "";
+      const res = await fetch(`/api/room/${code}${qs}`, { cache: "no-store" });
       if (!res.ok) return null;
       return (await res.json()) as RoomSnapshot;
     } catch {
@@ -74,6 +85,9 @@ export const api = {
   intent: (code: string, intent: HotSeatIntent) => post(code, { type: "intent", intent }),
   clearAnswers: (code: string, hostKey: string) => post(code, { type: "clear-answers", hostKey }),
   kick: (code: string, hostKey: string, playerId: string) => post(code, { type: "kick", hostKey, playerId }),
+  suggest: (code: string, playerId: string, by: string, question: QuestionDraft) =>
+    post(code, { type: "suggest", playerId, by, question }),
+  suggestionDone: (code: string, hostKey: string, id: string) => post(code, { type: "suggestion-done", hostKey, id }),
 };
 
 /** Downscale an image file to a small square-ish JPEG data URL (default 160px). */

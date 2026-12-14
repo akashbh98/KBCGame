@@ -10,7 +10,7 @@ import { sfx } from "@/lib/sound";
 
 const FEATURES = [
   { icon: Zap, title: "Fastest Finger First", text: "3 rapid ordering questions on every phone, timed to the millisecond." },
-  { icon: MapPin, title: "Local trivia", text: "Varanasi, Muzaffarnagar, Chandigarh, Delhi, Jaipur & Mumbai packs." },
+  { icon: MapPin, title: "Local trivia", text: "10 city packs: Varanasi, Muzaffarnagar, Chandigarh, Delhi, Jaipur, Mumbai, Lucknow, Kolkata, Bengaluru, Hyderabad." },
   { icon: Sparkles, title: "4 lifelines", text: "50:50, Flip the Question, Double Dip and Ask the Room." },
   { icon: Crown, title: "Funny prizes", text: "From a pack of chips to a 100-Year Assurance Platform Subscription." },
   { icon: FileText, title: "Winner's cheque", text: "Printable souvenir cheque + UPI-style payout animation." },

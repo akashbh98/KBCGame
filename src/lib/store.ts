@@ -1,4 +1,4 @@
-import type { FFFSubmission, GameState, HotSeatIntent, Player } from "./types";
+import type { FFFSubmission, GameState, HotSeatIntent, Player, Suggestion } from "./types";
 
 /**
  * Zero-config room store.
@@ -15,6 +15,8 @@ import type { FFFSubmission, GameState, HotSeatIntent, Player } from "./types";
 
 const TTL_SECONDS = 60 * 60 * 8;
 const MAX_PLAYERS = 40;
+export const MAX_SUGGESTIONS = 30;
+export const MAX_SUGGESTIONS_PER_PLAYER = 5;
 
 export interface StoredPlayer extends Player {
   photo?: string;
@@ -26,6 +28,7 @@ export interface RoomData {
   players: Record<string, StoredPlayer>;
   answers: Record<string, FFFSubmission>;
   intent: HotSeatIntent | null;
+  suggestions: Record<string, Suggestion>;
 }
 
 interface Backend {
@@ -38,6 +41,9 @@ interface Backend {
   writeIntent(code: string, intent: HotSeatIntent): Promise<void>;
   clearAnswers(code: string, hostKey: string): Promise<void>;
   removePlayer(code: string, id: string, hostKey: string): Promise<void>;
+  /** Returns false when the room or player has reached the suggestion cap. */
+  writeSuggestion(code: string, sug: Suggestion): Promise<boolean>;
+  deleteSuggestion(code: string, id: string, hostKey: string): Promise<void>;
 }
 
 /* ------------------------------ memory ------------------------------ */
@@ -55,7 +61,7 @@ function memRoom(code: string): MemRoom {
   for (const [k, r] of rooms) if (now - r.touched > TTL_SECONDS * 1000) rooms.delete(k);
   let r = rooms.get(code);
   if (!r) {
-    r = { state: null, hostKey: null, players: {}, answers: {}, intent: null, touched: now };
+    r = { state: null, hostKey: null, players: {}, answers: {}, intent: null, suggestions: {}, touched: now };
     rooms.set(code, r);
   }
   r.touched = now;
@@ -66,7 +72,7 @@ const memory: Backend = {
   name: "memory",
   async read(code) {
     const r = memRoom(code);
-    return { state: r.state, hostKey: r.hostKey, players: r.players, answers: r.answers, intent: r.intent };
+    return { state: r.state, hostKey: r.hostKey, players: r.players, answers: r.answers, intent: r.intent, suggestions: r.suggestions };
   },
   async readPhoto(code, id) {
     return memRoom(code).players[id]?.photo ?? null;
@@ -101,12 +107,25 @@ const memory: Backend = {
     delete r.players[id];
     delete r.answers[id];
   },
+  async writeSuggestion(code, sug) {
+    const r = memRoom(code);
+    const all = Object.values(r.suggestions);
+    if (all.length >= MAX_SUGGESTIONS) return false;
+    if (all.filter((x) => x.playerId === sug.playerId).length >= MAX_SUGGESTIONS_PER_PLAYER) return false;
+    r.suggestions[sug.id] = sug;
+    return true;
+  },
+  async deleteSuggestion(code, id, hostKey) {
+    const r = memRoom(code);
+    if (r.hostKey && r.hostKey !== hostKey) return;
+    delete r.suggestions[id];
+  },
 };
 
 /* ------------------------------ redis (REST) ------------------------------ */
 /*
  * Free-tier friendly layout: one hash per room, so a poll is ONE command (HGETALL).
- *   kbc:{code}     fields: state, host, intent, p:{playerId}, a:{playerId}
+ *   kbc:{code}     fields: state, host, intent, p:{playerId}, a:{playerId}, s:{suggestionId}
  *   kbc:{code}:ph  field per player id -> selfie (fetched once, never polled)
  * Multi-step writes run as a single EVAL script (one command each).
  */
@@ -169,6 +188,25 @@ redis.call('HDEL', KEYS[1], 'p:' .. ARGV[2], 'a:' .. ARGV[2])
 redis.call('HDEL', KEYS[2], ARGV[2])
 return 1`;
 
+// ARGV: id, json, playerId, roomCap, playerCap, ttl
+const LUA_WRITE_SUGGESTION = `
+local total, mine = 0, 0
+local needle = '"playerId":' .. cjson.encode(ARGV[3])
+for i, v in ipairs(redis.call('HGETALL', KEYS[1])) do
+  if i % 2 == 1 and string.sub(v, 1, 2) == 's:' then total = total + 1 end
+  if i % 2 == 0 and string.find(v, needle, 1, true) and string.find(v, '"question":', 1, true) then mine = mine + 1 end
+end
+if total >= tonumber(ARGV[4]) or mine >= tonumber(ARGV[5]) then return 0 end
+redis.call('HSET', KEYS[1], 's:' .. ARGV[1], ARGV[2])
+redis.call('EXPIRE', KEYS[1], ARGV[6])
+return 1`;
+
+const LUA_DELETE_SUGGESTION = `
+local h = redis.call('HGET', KEYS[1], 'host')
+if h and h ~= ARGV[1] then return 0 end
+redis.call('HDEL', KEYS[1], 's:' .. ARGV[2])
+return 1`;
+
 function safeParse<T>(s: unknown): T | null {
   if (typeof s !== "string") return null;
   try {
@@ -182,7 +220,7 @@ const redis: Backend = {
   name: "redis",
   async read(code) {
     const flat = await cmd(["HGETALL", roomKey(code)]);
-    const data: RoomData = { state: null, hostKey: null, players: {}, answers: {}, intent: null };
+    const data: RoomData = { state: null, hostKey: null, players: {}, answers: {}, intent: null, suggestions: {} };
     if (!Array.isArray(flat)) return data;
     for (let i = 0; i < flat.length; i += 2) {
       const field = String(flat[i]);
@@ -196,6 +234,9 @@ const redis: Backend = {
       } else if (field.startsWith("a:")) {
         const a = safeParse<FFFSubmission>(value);
         if (a) data.answers[field.slice(2)] = a;
+      } else if (field.startsWith("s:")) {
+        const sg = safeParse<Suggestion>(value);
+        if (sg) data.suggestions[field.slice(2)] = sg;
       }
     }
     return data;
@@ -227,6 +268,16 @@ const redis: Backend = {
   },
   async removePlayer(code, id, hostKey) {
     await cmd(["EVAL", LUA_REMOVE_PLAYER, 2, roomKey(code), photoKey(code), hostKey, id]);
+  },
+  async writeSuggestion(code, sug) {
+    const ok = await cmd([
+      "EVAL", LUA_WRITE_SUGGESTION, 1, roomKey(code),
+      sug.id, JSON.stringify(sug), sug.playerId, MAX_SUGGESTIONS, MAX_SUGGESTIONS_PER_PLAYER, TTL_SECONDS,
+    ]);
+    return Number(ok) === 1;
+  },
+  async deleteSuggestion(code, id, hostKey) {
+    await cmd(["EVAL", LUA_DELETE_SUGGESTION, 1, roomKey(code), hostKey, id]);
   },
 };
 
