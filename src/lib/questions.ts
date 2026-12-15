@@ -3,7 +3,7 @@ import regional from "@/data/regional.json";
 import fffBank from "@/data/fff.json";
 import type { Category, FFFQuestion, Question, RegionId, Tier } from "./types";
 
-const CATEGORIES: Category[] = ["Science", "History", "Geography", "Civics", "Pop Culture", "General", "Local", "Custom"];
+const CATEGORIES: Category[] = ["Science", "History", "Geography", "Civics", "Pop Culture", "General", "Sports", "Mythology", "Arts & Culture", "Local", "Custom"];
 
 function isTier(n: unknown): n is Tier {
   return n === 1 || n === 2 || n === 3 || n === 4 || n === 5;

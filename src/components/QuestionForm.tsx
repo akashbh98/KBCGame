@@ -13,7 +13,7 @@ const TIERS: { tier: Tier; label: string }[] = [
   { tier: 4, label: "Class 9" },
   { tier: 5, label: "Hard (Class 10)" },
 ];
-const CATEGORIES: Category[] = ["General", "Science", "History", "Geography", "Civics", "Pop Culture", "Local"];
+const CATEGORIES: Category[] = ["General", "Science", "History", "Geography", "Civics", "Pop Culture", "Sports", "Mythology", "Arts & Culture", "Local"];
 
 export function validateDraft(d: QuestionDraft): string | null {
   if (d.q.trim().length < 8) return "Write a slightly longer question.";

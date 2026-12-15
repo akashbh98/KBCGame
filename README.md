@@ -6,7 +6,7 @@ This is a studio-style quiz game in the "millionaire" format, for family nights,
 - **Host dashboard.** Create a room in one click, copy the invite link or send it with `mailto:`, and set up the game.
 - **Mode A: Multiplayer + Fastest Finger First (FFF).** Guests join from their phones with a name, city and an optional selfie. The selfie is shrunk to about 8 KB of base64. FFF is 3 rapid ordering questions. Each phone times its own answers to the millisecond, so device clocks don't matter. The host sees a live board, and the fastest player with all orders correct is crowned. The hot-seat contestant can lock answers from their phone, and the host reveals them.
 - **Mode B: In-person Hot Seat** (`/hotseat`). This mode skips FFF and runs on one screen. The host types the name, takes an optional photo, reads the question aloud and locks the answer with the A/B/C/D buttons.
-- **Question engine.** There are 122 curated questions across 5 difficulty tiers (Class 5 to Class 10) in Science, History, Geography, Civics and Pop Culture. There are also 84 local trivia questions for 10 cities (Varanasi, Muzaffarnagar, Chandigarh, Delhi, Jaipur, Mumbai, Lucknow, Kolkata, Bengaluru, Hyderabad), which are added at levels 2, 5, 8 and so on. There are 18 FFF ordering questions.
+- **Question engine.** There are about 1,480 curated questions across 5 difficulty tiers, from easy (Class 5) to KBC-style tough, in Science, History, Geography, Civics and Economy, Pop Culture, Sports, Mythology, Arts & Culture and General Knowledge. There are also 84 local trivia questions for 10 cities (Varanasi, Muzaffarnagar, Chandigarh, Delhi, Jaipur, Mumbai, Lucknow, Kolkata, Bengaluru, Hyderabad), which are added at levels 2, 5, 8 and so on. There are 18 FFF ordering questions.
 - **A question bank that grows:**
   - *No repeats across games:* the host device remembers which questions it has already shown and picks fresh ones first. Settings shows how many are still unplayed, with a reset option.
   - *Friends suggest questions:* guests tap **Suggest a question** (in the lobby, after FFF, or after a game). The host approves or rejects each one. Approved questions join the host's pool and show "by <name>" when they come up. Suggestions are hidden from other guests and capped at 5 per friend and 30 per room.
@@ -36,6 +36,10 @@ phones check every 1s while a question is live, every 2–2.5s in the lobby or d
 - Hot Seat mode runs entirely in the browser (localStorage) and never touches the network.
 
 Each writer owns its own field (host → game state, each guest → their own player/answer field), so guests never overwrite each other. Correct answers are stripped from what guests receive.
+
+## Question packs
+
+`question-packs/` holds optional packs to upload from Settings → **Upload custom JSON**. `cricket.json` adds 303 cricket questions.
 
 ## Custom questions JSON
 ```json

@@ -5,6 +5,9 @@ export type Category =
   | "Civics"
   | "Pop Culture"
   | "General"
+  | "Sports"
+  | "Mythology"
+  | "Arts & Culture"
   | "Local"
   | "Custom";
 
