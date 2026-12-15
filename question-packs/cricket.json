@@ -1,0 +1,4244 @@
+[
+  {
+    "id": "cricket-001",
+    "q": "How many players does each team have on the field in a cricket match?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "11"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Substitutes may field, but only 11 players per side take the field at a time."
+  },
+  {
+    "id": "cricket-002",
+    "q": "How many legal balls make up a standard over in cricket?",
+    "options": [
+      "6",
+      "10",
+      "8",
+      "5"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Australia once used 8-ball overs in Test cricket, until 1979."
+  },
+  {
+    "id": "cricket-003",
+    "q": "How many stumps stand at each end of the pitch?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Two bails rest on top of the three stumps to form the wicket."
+  },
+  {
+    "id": "cricket-004",
+    "q": "How many runs does a batter get for hitting the ball over the boundary without it bouncing?",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "If the ball bounces before crossing the rope, it is only a four."
+  },
+  {
+    "id": "cricket-005",
+    "q": "How many runs are scored when the ball bounces and then crosses the boundary rope?",
+    "options": [
+      "3",
+      "6",
+      "2",
+      "4"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Fours and sixes are called boundaries."
+  },
+  {
+    "id": "cricket-006",
+    "q": "Which Indian batter is lovingly called the 'God of Cricket'?",
+    "options": [
+      "MS Dhoni",
+      "Kapil Dev",
+      "Sachin Tendulkar",
+      "Rahul Dravid"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Sachin played international cricket for 24 years, from 1989 to 2013."
+  },
+  {
+    "id": "cricket-007",
+    "q": "In which year did India win its first Cricket World Cup under Kapil Dev?",
+    "options": [
+      "1992",
+      "1975",
+      "1983",
+      "1987"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "India beat the mighty West Indies in the final at Lord's."
+  },
+  {
+    "id": "cricket-008",
+    "q": "Who captained India to victory in the 2011 ODI World Cup?",
+    "options": [
+      "MS Dhoni",
+      "Gautam Gambhir",
+      "Virat Kohli",
+      "Sourav Ganguly"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Dhoni finished the final with a six and was Player of the Match."
+  },
+  {
+    "id": "cricket-009",
+    "q": "Which Indian captain is famously nicknamed 'Captain Cool'?",
+    "options": [
+      "Rohit Sharma",
+      "MS Dhoni",
+      "Virat Kohli",
+      "Kapil Dev"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Dhoni was known for staying calm under pressure."
+  },
+  {
+    "id": "cricket-010",
+    "q": "What is it called when a batter is out without scoring a run?",
+    "options": [
+      "A blank",
+      "An egg",
+      "A duck",
+      "A nil"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "The name comes from the zero looking like a duck's egg."
+  },
+  {
+    "id": "cricket-011",
+    "q": "What does LBW stand for?",
+    "options": [
+      "Left Behind Wicket",
+      "Leg Before Wicket",
+      "Leg Beside Wicket",
+      "Long Ball Wide"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "An LBW is given when the ball would have hit the stumps but hits the batter's body instead."
+  },
+  {
+    "id": "cricket-012",
+    "q": "Which fielder stands behind the stumps to catch the ball?",
+    "options": [
+      "Square leg",
+      "Slip",
+      "Wicket-keeper",
+      "Gully"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "The wicket-keeper is the only fielder allowed to wear gloves and leg pads."
+  },
+  {
+    "id": "cricket-013",
+    "q": "What are the two small wooden pieces placed on top of the stumps called?",
+    "options": [
+      "Bails",
+      "Clips",
+      "Caps",
+      "Pins"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "A batter is bowled only if at least one bail is dislodged."
+  },
+  {
+    "id": "cricket-014",
+    "q": "How long is a cricket pitch, from stumps to stumps?",
+    "options": [
+      "26 yards",
+      "24 yards",
+      "20 yards",
+      "22 yards"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "22 yards is about 20.12 metres, the length of an old 'chain'."
+  },
+  {
+    "id": "cricket-015",
+    "q": "What is a score of 100 runs by a single batter called?",
+    "options": [
+      "Maiden",
+      "Hat-trick",
+      "Half-century",
+      "Century"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "A score of 50 is called a half-century."
+  },
+  {
+    "id": "cricket-016",
+    "q": "What is it called when a bowler takes wickets on three consecutive deliveries?",
+    "options": [
+      "Hat-trick",
+      "Treble",
+      "Triple strike",
+      "Three-peat"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "The term began in cricket: a bowler was once given a hat for the feat!"
+  },
+  {
+    "id": "cricket-017",
+    "q": "What does IPL stand for?",
+    "options": [
+      "Indian Premier League",
+      "Indian Players League",
+      "International Premier League",
+      "Indian Professional League"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "The IPL began in 2008."
+  },
+  {
+    "id": "cricket-018",
+    "q": "India beat which team in the final of the 2011 ODI World Cup?",
+    "options": [
+      "Pakistan",
+      "England",
+      "Australia",
+      "Sri Lanka"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "India chased 275 to win by 6 wickets."
+  },
+  {
+    "id": "cricket-019",
+    "q": "At which stadium was the 2011 World Cup final played?",
+    "options": [
+      "Arun Jaitley Stadium, Delhi",
+      "M. Chinnaswamy Stadium, Bengaluru",
+      "Wankhede Stadium, Mumbai",
+      "Eden Gardens, Kolkata"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "It was the first time a host nation won the World Cup final at home."
+  },
+  {
+    "id": "cricket-020",
+    "q": "How many overs does each team face in a standard ODI?",
+    "options": [
+      "60",
+      "50",
+      "40",
+      "20"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Early ODIs were 60 overs a side."
+  },
+  {
+    "id": "cricket-021",
+    "q": "How many overs does each team face in a T20 match?",
+    "options": [
+      "10",
+      "25",
+      "20",
+      "30"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "T20 stands for Twenty20, meaning 20 overs a side."
+  },
+  {
+    "id": "cricket-022",
+    "q": "What is the maximum number of days scheduled for a Test match today?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Some early Tests were 'timeless', with no fixed limit."
+  },
+  {
+    "id": "cricket-023",
+    "q": "What colour is the ball traditionally used in day Test matches?",
+    "options": [
+      "Red",
+      "White",
+      "Yellow",
+      "Pink"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "White balls are used in ODIs and T20s, pink in day-night Tests."
+  },
+  {
+    "id": "cricket-024",
+    "q": "Which IPL franchise is most closely associated with MS Dhoni?",
+    "options": [
+      "Chennai Super Kings",
+      "Mumbai Indians",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bengaluru"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Dhoni is affectionately called 'Thala' by CSK fans."
+  },
+  {
+    "id": "cricket-025",
+    "q": "Which IPL team has Virat Kohli played for throughout his IPL career?",
+    "options": [
+      "Chennai Super Kings",
+      "Royal Challengers Bengaluru",
+      "Delhi Capitals",
+      "Mumbai Indians"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Kohli joined RCB in the very first IPL season in 2008."
+  },
+  {
+    "id": "cricket-026",
+    "q": "Which Indian batter is nicknamed 'Hitman'?",
+    "options": [
+      "Shikhar Dhawan",
+      "Rohit Sharma",
+      "Hardik Pandya",
+      "KL Rahul"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Rohit is famous for his effortless six-hitting."
+  },
+  {
+    "id": "cricket-027",
+    "q": "What is a delivery called when it passes too wide of the batter to be hit, giving an extra run?",
+    "options": [
+      "Bye",
+      "No-ball",
+      "Dead ball",
+      "Wide"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "A wide must be bowled again."
+  },
+  {
+    "id": "cricket-028",
+    "q": "What is a delivery called when the bowler's front foot lands beyond the popping crease?",
+    "options": [
+      "Bouncer",
+      "No-ball",
+      "Wide",
+      "Beamer"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "In limited-overs cricket, a no-ball for overstepping is followed by a free hit."
+  },
+  {
+    "id": "cricket-029",
+    "q": "What is the delivery after a front-foot no-ball called in limited-overs cricket?",
+    "options": [
+      "Free hit",
+      "Bonus ball",
+      "Extra hit",
+      "Power ball"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "On a free hit the batter cannot be out bowled, caught or LBW."
+  },
+  {
+    "id": "cricket-030",
+    "q": "A full ball aimed right at the batter's toes is called a?",
+    "options": [
+      "Yorker",
+      "Bouncer",
+      "Googly",
+      "Full toss"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Yorkers are hard to score off, especially at the death."
+  },
+  {
+    "id": "cricket-031",
+    "q": "A short-pitched ball that rises towards the batter's head is called a?",
+    "options": [
+      "Yorker",
+      "Bouncer",
+      "Half-volley",
+      "Leg-cutter"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Fast bowlers use bouncers to unsettle batters."
+  },
+  {
+    "id": "cricket-032",
+    "q": "Which shot is MS Dhoni famous for?",
+    "options": [
+      "Helicopter shot",
+      "Reverse sweep",
+      "Dilscoop",
+      "Switch hit"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Dhoni learned it from his childhood friend Santosh Lal."
+  },
+  {
+    "id": "cricket-033",
+    "q": "Which Indian batter is known as 'The Wall'?",
+    "options": [
+      "Sunil Gavaskar",
+      "Cheteshwar Pujara",
+      "VVS Laxman",
+      "Rahul Dravid"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Dravid faced more than 31,000 balls in Test cricket."
+  },
+  {
+    "id": "cricket-034",
+    "q": "In which city is the famous Eden Gardens stadium?",
+    "options": [
+      "Chennai",
+      "Mumbai",
+      "Kolkata",
+      "Delhi"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Eden Gardens is one of the oldest cricket grounds in India, set up in 1864."
+  },
+  {
+    "id": "cricket-035",
+    "q": "In which city is the M. Chinnaswamy Stadium located?",
+    "options": [
+      "Chennai",
+      "Hyderabad",
+      "Bengaluru",
+      "Mysuru"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "It is home to Royal Challengers Bengaluru."
+  },
+  {
+    "id": "cricket-036",
+    "q": "The Ashes is a Test series played between which two teams?",
+    "options": [
+      "Australia and New Zealand",
+      "England and Australia",
+      "India and Pakistan",
+      "England and West Indies"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "It has been contested since 1882-83."
+  },
+  {
+    "id": "cricket-037",
+    "q": "In which country did the game of cricket originate?",
+    "options": [
+      "England",
+      "South Africa",
+      "India",
+      "Australia"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Cricket is believed to have started in south-east England centuries ago."
+  },
+  {
+    "id": "cricket-038",
+    "q": "What is the outer covering of a traditional cricket ball made of?",
+    "options": [
+      "Plastic",
+      "Leather",
+      "Cloth",
+      "Rubber"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "The leather is stitched around a cork core."
+  },
+  {
+    "id": "cricket-039",
+    "q": "What does an umpire's raised index finger signal?",
+    "options": [
+      "A wide",
+      "A six",
+      "A no-ball",
+      "The batter is out"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Umpires often raise the finger slowly to add drama!"
+  },
+  {
+    "id": "cricket-040",
+    "q": "An umpire raising both arms straight above the head signals a?",
+    "options": [
+      "Four",
+      "Bye",
+      "Wide",
+      "Six"
+    ],
+    "answer": "D",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "A four is signalled by waving one arm across the chest."
+  },
+  {
+    "id": "cricket-041",
+    "q": "Which 2001 film shows villagers playing cricket against British officers to cancel a tax?",
+    "options": [
+      "Iqbal",
+      "Chak De! India",
+      "Lagaan",
+      "Swades"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Lagaan was nominated for the Oscar for Best Foreign Language Film."
+  },
+  {
+    "id": "cricket-042",
+    "q": "Who played MS Dhoni in the 2016 film 'M.S. Dhoni: The Untold Story'?",
+    "options": [
+      "Sushant Singh Rajput",
+      "Ranveer Singh",
+      "Shahid Kapoor",
+      "Ranbir Kapoor"
+    ],
+    "answer": "A",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "The film traced Dhoni's journey from Ranchi to World Cup glory."
+  },
+  {
+    "id": "cricket-043",
+    "q": "An over in which the bowler concedes no runs is called a?",
+    "options": [
+      "Dot over",
+      "Zero over",
+      "Maiden over",
+      "Empty over"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "A maiden with a wicket is called a wicket maiden."
+  },
+  {
+    "id": "cricket-044",
+    "q": "What is used to decide which team bats or bowls first?",
+    "options": [
+      "A dice roll",
+      "A coin toss",
+      "A penalty shootout",
+      "Rock-paper-scissors"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "The home captain tosses, and the visiting captain calls."
+  },
+  {
+    "id": "cricket-045",
+    "q": "In a Test match, the two scheduled breaks during the day are lunch and?",
+    "options": [
+      "Snacks",
+      "Tea",
+      "Breakfast",
+      "Dinner"
+    ],
+    "answer": "B",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "Drinks breaks are also taken in hot weather."
+  },
+  {
+    "id": "cricket-046",
+    "q": "What is the governing body of world cricket?",
+    "options": [
+      "IOC",
+      "FIFA",
+      "ICC",
+      "BCCI"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "ICC stands for International Cricket Council."
+  },
+  {
+    "id": "cricket-047",
+    "q": "The Indian men's cricket team is often called the?",
+    "options": [
+      "Blue Tigers",
+      "Royal Blues",
+      "Men in Blue",
+      "Men in Green"
+    ],
+    "answer": "C",
+    "tier": 1,
+    "category": "Custom",
+    "fact": "India wears blue in limited-overs cricket."
+  },
+  {
+    "id": "cricket-048",
+    "q": "Which team did India beat in the final of the first T20 World Cup in 2007?",
+    "options": [
+      "Sri Lanka",
+      "Pakistan",
+      "Australia",
+      "South Africa"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "India won by 5 runs in Johannesburg."
+  },
+  {
+    "id": "cricket-049",
+    "q": "Who hit six sixes in an over against England in the 2007 T20 World Cup?",
+    "options": [
+      "Virender Sehwag",
+      "Yuvraj Singh",
+      "Yusuf Pathan",
+      "MS Dhoni"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The unlucky bowler was Stuart Broad."
+  },
+  {
+    "id": "cricket-050",
+    "q": "Which team did India beat in the 2024 T20 World Cup final?",
+    "options": [
+      "England",
+      "New Zealand",
+      "Australia",
+      "South Africa"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "India won by 7 runs in Barbados."
+  },
+  {
+    "id": "cricket-051",
+    "q": "Who captained India to the 2024 T20 World Cup title?",
+    "options": [
+      "Jasprit Bumrah",
+      "Hardik Pandya",
+      "Virat Kohli",
+      "Rohit Sharma"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Rohit, Kohli and Jadeja retired from T20Is right after the win."
+  },
+  {
+    "id": "cricket-052",
+    "q": "Which team beat India in the final of the 2023 ODI World Cup in Ahmedabad?",
+    "options": [
+      "New Zealand",
+      "England",
+      "South Africa",
+      "Australia"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "It was Australia's sixth men's ODI World Cup title."
+  },
+  {
+    "id": "cricket-053",
+    "q": "Which is the largest cricket stadium in the world by capacity?",
+    "options": [
+      "Narendra Modi Stadium, Ahmedabad",
+      "Melbourne Cricket Ground",
+      "Lord's, London",
+      "Eden Gardens, Kolkata"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "It can hold about 1,32,000 spectators."
+  },
+  {
+    "id": "cricket-054",
+    "q": "Which ground is known as the 'Home of Cricket'?",
+    "options": [
+      "Melbourne Cricket Ground",
+      "Lord's",
+      "The Oval",
+      "Eden Gardens"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Lord's in London is home to the MCC, keeper of the Laws of Cricket."
+  },
+  {
+    "id": "cricket-055",
+    "q": "Which country has won the most men's ODI World Cups?",
+    "options": [
+      "India",
+      "Australia",
+      "West Indies",
+      "England"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Australia won in 1987, 1999, 2003, 2007, 2015 and 2023."
+  },
+  {
+    "id": "cricket-056",
+    "q": "Whom did India beat in the 1983 World Cup final?",
+    "options": [
+      "Pakistan",
+      "West Indies",
+      "England",
+      "Australia"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "West Indies had won the previous two World Cups."
+  },
+  {
+    "id": "cricket-057",
+    "q": "How many international centuries did Sachin Tendulkar score?",
+    "options": [
+      "100",
+      "75",
+      "89",
+      "110"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "51 in Tests and 49 in ODIs."
+  },
+  {
+    "id": "cricket-058",
+    "q": "Who scored the first double century in men's ODI cricket?",
+    "options": [
+      "Virender Sehwag",
+      "Sachin Tendulkar",
+      "Rohit Sharma",
+      "Chris Gayle"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Sachin made 200* against South Africa at Gwalior in 2010."
+  },
+  {
+    "id": "cricket-059",
+    "q": "Which bowler is the only one to take 800 Test wickets?",
+    "options": [
+      "James Anderson",
+      "Shane Warne",
+      "Anil Kumble",
+      "Muttiah Muralitharan"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "He took his 800th wicket with his last ball in Test cricket, in 2010."
+  },
+  {
+    "id": "cricket-060",
+    "q": "Which Pakistani bowler is called the 'Sultan of Swing'?",
+    "options": [
+      "Waqar Younis",
+      "Shoaib Akhtar",
+      "Imran Khan",
+      "Wasim Akram"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Akram took more than 900 international wickets."
+  },
+  {
+    "id": "cricket-061",
+    "q": "Who captained Pakistan to the 1992 World Cup title?",
+    "options": [
+      "Javed Miandad",
+      "Inzamam-ul-Haq",
+      "Wasim Akram",
+      "Imran Khan"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Pakistan beat England in the final at the MCG."
+  },
+  {
+    "id": "cricket-062",
+    "q": "Which Indian all-rounder was nicknamed the 'Haryana Hurricane'?",
+    "options": [
+      "Virender Sehwag",
+      "Kapil Dev",
+      "Yuvraj Singh",
+      "Ashish Nehra"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Kapil took 434 Test wickets and scored over 5,000 Test runs."
+  },
+  {
+    "id": "cricket-063",
+    "q": "Which Indian captain waved his shirt on the Lord's balcony after the 2002 NatWest final?",
+    "options": [
+      "Rahul Dravid",
+      "Sourav Ganguly",
+      "Anil Kumble",
+      "Mohammad Azharuddin"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "India chased 326 to beat England."
+  },
+  {
+    "id": "cricket-064",
+    "q": "The Border-Gavaskar Trophy is played between India and?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "England"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "It is named after Allan Border and Sunil Gavaskar."
+  },
+  {
+    "id": "cricket-065",
+    "q": "In which year was the first IPL season played?",
+    "options": [
+      "2010",
+      "2007",
+      "2008",
+      "2006"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Eight franchises took part in the first season."
+  },
+  {
+    "id": "cricket-066",
+    "q": "Which cap is given to the leading wicket-taker of an IPL season?",
+    "options": [
+      "Purple Cap",
+      "Green Cap",
+      "Orange Cap",
+      "Blue Cap"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The Orange Cap goes to the leading run-scorer."
+  },
+  {
+    "id": "cricket-067",
+    "q": "Which cap is given to the leading run-scorer of an IPL season?",
+    "options": [
+      "Red Cap",
+      "Purple Cap",
+      "Orange Cap",
+      "Golden Cap"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Virat Kohli scored a record 973 runs in IPL 2016."
+  },
+  {
+    "id": "cricket-068",
+    "q": "What does DRS stand for in cricket?",
+    "options": [
+      "Dismissal Recheck System",
+      "Direct Replay Service",
+      "Decision Review System",
+      "Delivery Review Signal"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Each team gets a limited number of unsuccessful reviews per innings."
+  },
+  {
+    "id": "cricket-069",
+    "q": "Which method is used to set revised targets in rain-affected limited-overs matches?",
+    "options": [
+      "Duckworth-Lewis-Stern",
+      "Net Run Rate",
+      "Super Over",
+      "Hawk-Eye"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "It was introduced in 1997 and named after Frank Duckworth and Tony Lewis."
+  },
+  {
+    "id": "cricket-070",
+    "q": "Who was the first sportsperson to receive the Bharat Ratna?",
+    "options": [
+      "Sachin Tendulkar",
+      "Dhyan Chand",
+      "Milkha Singh",
+      "Kapil Dev"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "He received it in 2014, at the age of 40."
+  },
+  {
+    "id": "cricket-071",
+    "q": "What jersey number did Sachin Tendulkar wear for India?",
+    "options": [
+      "18",
+      "7",
+      "10",
+      "45"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The BCCI has informally retired the number 10 shirt."
+  },
+  {
+    "id": "cricket-072",
+    "q": "What jersey number is MS Dhoni famous for?",
+    "options": [
+      "18",
+      "7",
+      "10",
+      "3"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The BCCI retired the number 7 shirt in 2023."
+  },
+  {
+    "id": "cricket-073",
+    "q": "What is Virat Kohli's childhood nickname?",
+    "options": [
+      "Chotu",
+      "Golu",
+      "Cheeku",
+      "Bunty"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Former coach Ajit Chaudhary is said to have given him the name."
+  },
+  {
+    "id": "cricket-074",
+    "q": "In which city did MS Dhoni grow up?",
+    "options": [
+      "Kolkata",
+      "Jamshedpur",
+      "Ranchi",
+      "Patna"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Dhoni was a football goalkeeper before he took up wicket-keeping."
+  },
+  {
+    "id": "cricket-075",
+    "q": "Which Indian all-rounder is popularly called 'Sir' by fans?",
+    "options": [
+      "Ravindra Jadeja",
+      "Hardik Pandya",
+      "Axar Patel",
+      "R Ashwin"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Jadeja is also famous for his sword-swinging celebration."
+  },
+  {
+    "id": "cricket-076",
+    "q": "What was legendary spinner Anil Kumble's nickname?",
+    "options": [
+      "Tiger",
+      "Jumbo",
+      "Turbo",
+      "Rocket"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Kumble is India's highest Test wicket-taker with 619 wickets."
+  },
+  {
+    "id": "cricket-077",
+    "q": "Which film stars Ranveer Singh as Kapil Dev during the 1983 World Cup?",
+    "options": [
+      "Dangal",
+      "Jersey",
+      "Lagaan",
+      "83"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Deepika Padukone played Kapil's wife Romi."
+  },
+  {
+    "id": "cricket-078",
+    "q": "Who captained India to victory in the 2025 Women's ODI World Cup?",
+    "options": [
+      "Mithali Raj",
+      "Harmanpreet Kaur",
+      "Jhulan Goswami",
+      "Smriti Mandhana"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "It was India's first ever Women's ODI World Cup title."
+  },
+  {
+    "id": "cricket-079",
+    "q": "What is the maximum number of overs one bowler can bowl in an ODI?",
+    "options": [
+      "15",
+      "8",
+      "12",
+      "10"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "A bowler can bowl 4 overs in a T20."
+  },
+  {
+    "id": "cricket-080",
+    "q": "What is the maximum number of overs one bowler can bowl in a T20?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "In The Hundred, a bowler can bowl at most 20 balls."
+  },
+  {
+    "id": "cricket-081",
+    "q": "How is a tie in a T20 knockout match usually broken?",
+    "options": [
+      "Coin toss",
+      "Super Over",
+      "Extra innings of 5 overs",
+      "Bowl-out"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "A bowl-out was used in the 2007 T20 World Cup before the Super Over replaced it."
+  },
+  {
+    "id": "cricket-082",
+    "q": "What is the South African cricket team called?",
+    "options": [
+      "Kiwis",
+      "Lions",
+      "Springboks",
+      "Proteas"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The protea is South Africa's national flower."
+  },
+  {
+    "id": "cricket-083",
+    "q": "What is the New Zealand men's cricket team called?",
+    "options": [
+      "All Blacks",
+      "Kiwis",
+      "Black Caps",
+      "Silver Ferns"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The All Blacks are New Zealand's rugby team."
+  },
+  {
+    "id": "cricket-084",
+    "q": "Which IPL team's anthem is 'Korbo Lorbo Jeetbo'?",
+    "options": [
+      "Punjab Kings",
+      "Rajasthan Royals",
+      "Mumbai Indians",
+      "Kolkata Knight Riders"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The phrase is Bengali for 'We will do, we will fight, we will win'."
+  },
+  {
+    "id": "cricket-085",
+    "q": "Which IPL team's fans chant 'Whistle Podu'?",
+    "options": [
+      "Gujarat Titans",
+      "Sunrisers Hyderabad",
+      "Delhi Capitals",
+      "Chennai Super Kings"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "It is a Tamil phrase meaning 'Blow the whistle'."
+  },
+  {
+    "id": "cricket-086",
+    "q": "Which wood is traditionally used to make cricket bats?",
+    "options": [
+      "Oak",
+      "Willow",
+      "Pine",
+      "Teak"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "English willow and Kashmir willow are the two main varieties."
+  },
+  {
+    "id": "cricket-087",
+    "q": "Which of these is NOT a way for a batter to be dismissed?",
+    "options": [
+      "Hit wicket",
+      "Out of bounds",
+      "Bowled",
+      "Stumped"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Batters can be out caught, bowled, LBW, run out, stumped and more, but never 'out of bounds'."
+  },
+  {
+    "id": "cricket-088",
+    "q": "Which ground is NOT in England?",
+    "options": [
+      "Edgbaston",
+      "The Gabba",
+      "Lord's",
+      "The Oval"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "The Gabba is in Brisbane, Australia."
+  },
+  {
+    "id": "cricket-089",
+    "q": "In which city is the famous SCG cricket ground?",
+    "options": [
+      "Perth",
+      "Adelaide",
+      "Melbourne",
+      "Sydney"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "SCG stands for Sydney Cricket Ground."
+  },
+  {
+    "id": "cricket-090",
+    "q": "In which city is the Arun Jaitley Stadium, formerly the Feroz Shah Kotla?",
+    "options": [
+      "Lucknow",
+      "Jaipur",
+      "Delhi",
+      "Chandigarh"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Anil Kumble took all 10 wickets in an innings here in 1999."
+  },
+  {
+    "id": "cricket-091",
+    "q": "Taunting opponents with words on the field is called?",
+    "options": [
+      "Slogging",
+      "Sweeping",
+      "Sliding",
+      "Sledging"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Australian teams were famous for it."
+  },
+  {
+    "id": "cricket-092",
+    "q": "A batter's anxious phase between 90 and 99 runs is called the?",
+    "options": [
+      "Danger zone",
+      "Ton tension",
+      "Nervous nineties",
+      "Final stretch"
+    ],
+    "answer": "C",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Even Sachin Tendulkar was dismissed in the nineties many times."
+  },
+  {
+    "id": "cricket-093",
+    "q": "A player who is good at both batting and bowling is called an?",
+    "options": [
+      "All-rounder",
+      "Utility man",
+      "Opener",
+      "Specialist"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Kapil Dev, Jacques Kallis and Ben Stokes are famous all-rounders."
+  },
+  {
+    "id": "cricket-094",
+    "q": "An umpire waving an arm from side to side across the chest signals a?",
+    "options": [
+      "Out",
+      "Wide",
+      "Six",
+      "Four"
+    ],
+    "answer": "D",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Both arms raised above the head signal a six."
+  },
+  {
+    "id": "cricket-095",
+    "q": "What is a bowler taking five wickets in an innings often called?",
+    "options": [
+      "Five-for (fifer)",
+      "Full hand",
+      "High five",
+      "Penta"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "It is also called a five-wicket haul."
+  },
+  {
+    "id": "cricket-096",
+    "q": "Fans say VVS Laxman's initials stand for?",
+    "options": [
+      "Very Very Stylish",
+      "Very Very Special",
+      "Victory Victory Sure",
+      "Very Very Strong"
+    ],
+    "answer": "B",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "His full name is Vangipurapu Venkata Sai Laxman."
+  },
+  {
+    "id": "cricket-097",
+    "q": "Raised stitching around the middle of a cricket ball is called the?",
+    "options": [
+      "Seam",
+      "Lace",
+      "Collar",
+      "Ridge"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "Seam bowlers use it to make the ball deviate off the pitch."
+  },
+  {
+    "id": "cricket-098",
+    "q": "Which body runs cricket in India?",
+    "options": [
+      "BCCI",
+      "SAI",
+      "ICC",
+      "IOA"
+    ],
+    "answer": "A",
+    "tier": 2,
+    "category": "Custom",
+    "fact": "BCCI stands for Board of Control for Cricket in India."
+  },
+  {
+    "id": "cricket-099",
+    "q": "Which team did India beat in the final of the 2025 Champions Trophy?",
+    "options": [
+      "South Africa",
+      "Australia",
+      "Pakistan",
+      "New Zealand"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The final was played in Dubai, and Rohit Sharma was Player of the Match."
+  },
+  {
+    "id": "cricket-100",
+    "q": "Which team did India beat in the final of the 2025 Women's ODI World Cup?",
+    "options": [
+      "New Zealand",
+      "England",
+      "Australia",
+      "South Africa"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The final was played at the DY Patil Stadium in Navi Mumbai."
+  },
+  {
+    "id": "cricket-101",
+    "q": "What is the highest individual score in men's Test cricket?",
+    "options": [
+      "375",
+      "400*",
+      "501*",
+      "380"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Brian Lara scored 400* against England in Antigua in 2004."
+  },
+  {
+    "id": "cricket-102",
+    "q": "What was Sir Don Bradman's famous Test batting average?",
+    "options": [
+      "99.94",
+      "89.78",
+      "100.00",
+      "95.14"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He needed just 4 runs in his last innings for a 100 average, but was out for a duck."
+  },
+  {
+    "id": "cricket-103",
+    "q": "Who was the first batter to score 15,000 runs in Test cricket?",
+    "options": [
+      "Rahul Dravid",
+      "Ricky Ponting",
+      "Jacques Kallis",
+      "Sachin Tendulkar"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Sachin finished with 15,921 Test runs."
+  },
+  {
+    "id": "cricket-104",
+    "q": "Which Indian bowler took all 10 wickets in a Test innings against Pakistan in 1999?",
+    "options": [
+      "Javagal Srinath",
+      "Anil Kumble",
+      "Kapil Dev",
+      "Harbhajan Singh"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Kumble took 10 for 74 in Delhi."
+  },
+  {
+    "id": "cricket-105",
+    "q": "Shane Warne's 'Ball of the Century' in 1993 bowled which batter?",
+    "options": [
+      "Graham Gooch",
+      "Alec Stewart",
+      "Mike Atherton",
+      "Mike Gatting"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It was Warne's first ball in an Ashes Test."
+  },
+  {
+    "id": "cricket-106",
+    "q": "Who won the first men's ODI World Cup in 1975?",
+    "options": [
+      "Australia",
+      "England",
+      "India",
+      "West Indies"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Clive Lloyd scored a century in the final at Lord's."
+  },
+  {
+    "id": "cricket-107",
+    "q": "Who was Player of the Tournament at the 2011 ODI World Cup?",
+    "options": [
+      "Yuvraj Singh",
+      "Sachin Tendulkar",
+      "Gautam Gambhir",
+      "Zaheer Khan"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Yuvraj played the tournament while battling a tumour in his lung."
+  },
+  {
+    "id": "cricket-108",
+    "q": "Who was Player of the Match in the 2011 World Cup final?",
+    "options": [
+      "Zaheer Khan",
+      "Yuvraj Singh",
+      "Gautam Gambhir",
+      "MS Dhoni"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Dhoni scored 91* and promoted himself above Yuvraj."
+  },
+  {
+    "id": "cricket-109",
+    "q": "Which Indian was the first to score a triple century in Test cricket?",
+    "options": [
+      "Virender Sehwag",
+      "Karun Nair",
+      "Sunil Gavaskar",
+      "Rahul Dravid"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He scored 309 against Pakistan in Multan in 2004, earning the nickname 'Sultan of Multan'."
+  },
+  {
+    "id": "cricket-110",
+    "q": "VVS Laxman's famous 281 at Eden Gardens in 2001 came against which team?",
+    "options": [
+      "Pakistan",
+      "England",
+      "Australia",
+      "South Africa"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "India won after being asked to follow on, ending Australia's 16-Test winning streak."
+  },
+  {
+    "id": "cricket-111",
+    "q": "Who scored 175* off just 66 balls for RCB in IPL 2013?",
+    "options": [
+      "Brendon McCullum",
+      "Virat Kohli",
+      "Chris Gayle",
+      "AB de Villiers"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "His century came off only 30 balls."
+  },
+  {
+    "id": "cricket-112",
+    "q": "Who scored 158* in the very first IPL match in 2008?",
+    "options": [
+      "Sourav Ganguly",
+      "Sachin Tendulkar",
+      "Adam Gilchrist",
+      "Brendon McCullum"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He scored it for KKR against RCB in Bengaluru."
+  },
+  {
+    "id": "cricket-113",
+    "q": "Which team won the first IPL title in 2008?",
+    "options": [
+      "Chennai Super Kings",
+      "Deccan Chargers",
+      "Rajasthan Royals",
+      "Mumbai Indians"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "They were captained by Shane Warne."
+  },
+  {
+    "id": "cricket-114",
+    "q": "Which team won its first ever IPL title in 2025?",
+    "options": [
+      "Delhi Capitals",
+      "Punjab Kings",
+      "Lucknow Super Giants",
+      "Royal Challengers Bengaluru"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "RCB beat Punjab Kings in the final in Ahmedabad."
+  },
+  {
+    "id": "cricket-115",
+    "q": "Which team won the IPL in its very first season, 2022?",
+    "options": [
+      "Gujarat Titans",
+      "Rajasthan Royals",
+      "Lucknow Super Giants",
+      "Punjab Kings"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "They were captained by Hardik Pandya."
+  },
+  {
+    "id": "cricket-116",
+    "q": "In which country was the entire 2009 IPL season played?",
+    "options": [
+      "UAE",
+      "Sri Lanka",
+      "South Africa",
+      "England"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It was moved because it clashed with India's general elections."
+  },
+  {
+    "id": "cricket-117",
+    "q": "Which IPL team's fans are known as the 'Orange Army'?",
+    "options": [
+      "Punjab Kings",
+      "Sunrisers Hyderabad",
+      "Gujarat Titans",
+      "Kolkata Knight Riders"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Their team colour is orange."
+  },
+  {
+    "id": "cricket-118",
+    "q": "Where are the headquarters of the ICC?",
+    "options": [
+      "Dubai",
+      "Melbourne",
+      "London",
+      "Mumbai"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The ICC moved from Lord's to Dubai in 2005."
+  },
+  {
+    "id": "cricket-119",
+    "q": "After whom is India's Ranji Trophy named?",
+    "options": [
+      "C.K. Nayudu",
+      "Vinoo Mankad",
+      "Lala Amarnath",
+      "K.S. Ranjitsinhji"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Ranjitsinhji played Test cricket for England in the 1890s."
+  },
+  {
+    "id": "cricket-120",
+    "q": "Which team has won the Ranji Trophy the most times?",
+    "options": [
+      "Delhi",
+      "Mumbai",
+      "Vidarbha",
+      "Karnataka"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Mumbai has won the Ranji Trophy more than 40 times."
+  },
+  {
+    "id": "cricket-121",
+    "q": "A leg-spinner's delivery that turns the opposite way to a normal leg-break is called a?",
+    "options": [
+      "Arm ball",
+      "Googly",
+      "Flipper",
+      "Doosra"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "In Australia it is also called a 'wrong'un'."
+  },
+  {
+    "id": "cricket-122",
+    "q": "Which shot is named after Sri Lankan batter Tillakaratne Dilshan?",
+    "options": [
+      "Dilscoop",
+      "Dilsweep",
+      "Dilflick",
+      "Dilpull"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It is a scoop played over the wicket-keeper's head."
+  },
+  {
+    "id": "cricket-123",
+    "q": "Running out the non-striker for backing up too early is popularly named after which Indian?",
+    "options": [
+      "Vinoo Mankad",
+      "Vijay Hazare",
+      "Polly Umrigar",
+      "Lala Amarnath"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Since 2022 the Laws treat it as a regular run-out."
+  },
+  {
+    "id": "cricket-124",
+    "q": "Which of these is NOT a fielding position in cricket?",
+    "options": [
+      "Third man",
+      "Gully",
+      "Sweet spot",
+      "Short leg"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The 'sweet spot' is the best part of the bat to hit the ball with."
+  },
+  {
+    "id": "cricket-125",
+    "q": "Which Indian woman was the first to pass 7,000 runs in women's ODI cricket?",
+    "options": [
+      "Mithali Raj",
+      "Anjum Chopra",
+      "Smriti Mandhana",
+      "Harmanpreet Kaur"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Mithali's international career spanned 23 years."
+  },
+  {
+    "id": "cricket-126",
+    "q": "Which Indian fast bowler is nicknamed the 'Chakdaha Express'?",
+    "options": [
+      "Jhulan Goswami",
+      "Shikha Pandey",
+      "Renuka Singh",
+      "Amita Sharma"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Chakdaha is her home town in West Bengal."
+  },
+  {
+    "id": "cricket-127",
+    "q": "Which team won the first Women's Premier League in 2023?",
+    "options": [
+      "Royal Challengers Bengaluru",
+      "UP Warriorz",
+      "Mumbai Indians",
+      "Delhi Capitals"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "They beat Delhi Capitals in the final."
+  },
+  {
+    "id": "cricket-128",
+    "q": "How many Test matches did Sachin Tendulkar play?",
+    "options": [
+      "175",
+      "200",
+      "187",
+      "150"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "His 200th and final Test was at the Wankhede in 2013."
+  },
+  {
+    "id": "cricket-129",
+    "q": "Against which team did Sachin Tendulkar make his international debut in 1989?",
+    "options": [
+      "Pakistan",
+      "Australia",
+      "Sri Lanka",
+      "England"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He was just 16 years old, facing Wasim Akram and Waqar Younis in Karachi."
+  },
+  {
+    "id": "cricket-130",
+    "q": "Who became the first batter to score 50 ODI centuries?",
+    "options": [
+      "Sachin Tendulkar",
+      "Ricky Ponting",
+      "Rohit Sharma",
+      "Virat Kohli"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He reached 50 in the 2023 World Cup semi-final against New Zealand."
+  },
+  {
+    "id": "cricket-131",
+    "q": "Who took 7 wickets against New Zealand in the 2023 World Cup semi-final?",
+    "options": [
+      "Kuldeep Yadav",
+      "Mohammed Siraj",
+      "Jasprit Bumrah",
+      "Mohammed Shami"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "His 7 for 57 is the best by an Indian in an ODI."
+  },
+  {
+    "id": "cricket-132",
+    "q": "Who was Player of the Tournament at the 2024 T20 World Cup?",
+    "options": [
+      "Rohit Sharma",
+      "Suryakumar Yadav",
+      "Jasprit Bumrah",
+      "Arshdeep Singh"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Bumrah took 15 wickets at an economy rate under 4.2."
+  },
+  {
+    "id": "cricket-133",
+    "q": "Which ICC trophy did MS Dhoni's India win in 2013?",
+    "options": [
+      "T20 World Cup",
+      "World Test Championship",
+      "ODI World Cup",
+      "Champions Trophy"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Dhoni became the first captain to win all three ICC white-ball trophies."
+  },
+  {
+    "id": "cricket-134",
+    "q": "Where did MS Dhoni work as a ticket collector before becoming a star?",
+    "options": [
+      "Howrah railway station",
+      "Kharagpur railway station",
+      "Patna railway station",
+      "Ranchi railway station"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He worked there from 2001 to 2003."
+  },
+  {
+    "id": "cricket-135",
+    "q": "In which city were Yuvraj Singh and Kapil Dev both born?",
+    "options": [
+      "Ludhiana",
+      "Chandigarh",
+      "Amritsar",
+      "Delhi"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Yuvraj's father Yograj Singh also played for India."
+  },
+  {
+    "id": "cricket-136",
+    "q": "Virender Sehwag is fondly called the 'Nawab of' which area of Delhi?",
+    "options": [
+      "Chandni Chowk",
+      "Karol Bagh",
+      "Rohini",
+      "Najafgarh"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Najafgarh is in south-west Delhi."
+  },
+  {
+    "id": "cricket-137",
+    "q": "Who was the first batter to reach 10,000 Test runs?",
+    "options": [
+      "Sunil Gavaskar",
+      "Sachin Tendulkar",
+      "Allan Border",
+      "Viv Richards"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Gavaskar reached the mark in 1987 against Pakistan in Ahmedabad."
+  },
+  {
+    "id": "cricket-138",
+    "q": "Which team won the first World Test Championship final in 2021?",
+    "options": [
+      "India",
+      "England",
+      "New Zealand",
+      "Australia"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "They beat India in Southampton."
+  },
+  {
+    "id": "cricket-139",
+    "q": "Which team won the 2022 T20 World Cup?",
+    "options": [
+      "England",
+      "India",
+      "New Zealand",
+      "Pakistan"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "England beat Pakistan in the final at the MCG."
+  },
+  {
+    "id": "cricket-140",
+    "q": "Who captained Australia to World Cup titles in both 2003 and 2007?",
+    "options": [
+      "Adam Gilchrist",
+      "Ricky Ponting",
+      "Steve Waugh",
+      "Michael Clarke"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Ponting scored 140* in the 2003 final against India."
+  },
+  {
+    "id": "cricket-141",
+    "q": "Who captained Australia to the 2023 ODI World Cup title?",
+    "options": [
+      "Steve Smith",
+      "Aaron Finch",
+      "Pat Cummins",
+      "David Warner"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Australia lost their first two matches and still won the trophy."
+  },
+  {
+    "id": "cricket-142",
+    "q": "The 2019 World Cup final between England and New Zealand was finally decided by?",
+    "options": [
+      "Boundary count after a tied Super Over",
+      "Net run rate",
+      "Coin toss",
+      "Fewer wickets lost"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The rule was changed afterwards."
+  },
+  {
+    "id": "cricket-143",
+    "q": "Who was Player of the Match in the 2019 World Cup final?",
+    "options": [
+      "Jofra Archer",
+      "Ben Stokes",
+      "Kane Williamson",
+      "Jos Buttler"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Stokes scored 84* to take the match to a Super Over."
+  },
+  {
+    "id": "cricket-144",
+    "q": "Who ran out MS Dhoni with a direct hit in the 2019 World Cup semi-final?",
+    "options": [
+      "Kane Williamson",
+      "Martin Guptill",
+      "Ross Taylor",
+      "Trent Boult"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Dhoni was out for 50 and India lost by 18 runs."
+  },
+  {
+    "id": "cricket-145",
+    "q": "Since 2025, the India vs England Test series is played for which trophy?",
+    "options": [
+      "Kapil-Botham Trophy",
+      "Wisden Trophy",
+      "Anderson-Tendulkar Trophy",
+      "Pataudi Trophy"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The 2025 series in England ended 2-2."
+  },
+  {
+    "id": "cricket-146",
+    "q": "In December 2024, R Ashwin announced his retirement during a series against?",
+    "options": [
+      "New Zealand",
+      "Bangladesh",
+      "England",
+      "Australia"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He retired with 537 Test wickets."
+  },
+  {
+    "id": "cricket-147",
+    "q": "Who succeeded Rahul Dravid as India's head coach in 2024?",
+    "options": [
+      "Ashish Nehra",
+      "Gautam Gambhir",
+      "VVS Laxman",
+      "Ravi Shastri"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Dravid's last match as coach was the 2024 T20 World Cup final."
+  },
+  {
+    "id": "cricket-148",
+    "q": "In which city is the Green Park cricket stadium?",
+    "options": [
+      "Prayagraj",
+      "Kanpur",
+      "Varanasi",
+      "Lucknow"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It has hosted Test cricket since 1952."
+  },
+  {
+    "id": "cricket-149",
+    "q": "The Ekana Cricket Stadium is located in which city?",
+    "options": [
+      "Noida",
+      "Agra",
+      "Lucknow",
+      "Kanpur"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It is home to IPL team Lucknow Super Giants."
+  },
+  {
+    "id": "cricket-150",
+    "q": "In which city is the Holkar Cricket Stadium?",
+    "options": [
+      "Bhopal",
+      "Gwalior",
+      "Indore",
+      "Nagpur"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Virender Sehwag scored his ODI double century here in 2011."
+  },
+  {
+    "id": "cricket-151",
+    "q": "The picturesque HPCA cricket stadium is in which town?",
+    "options": [
+      "Dharamshala",
+      "Manali",
+      "Shimla",
+      "Dehradun"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It sits at about 1,450 metres with the Dhauladhar range behind it."
+  },
+  {
+    "id": "cricket-152",
+    "q": "In which city is the Sawai Mansingh Stadium?",
+    "options": [
+      "Ajmer",
+      "Udaipur",
+      "Jodhpur",
+      "Jaipur"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "MS Dhoni scored 183* here against Sri Lanka in 2005."
+  },
+  {
+    "id": "cricket-153",
+    "q": "A new international cricket stadium with a Lord Shiva-inspired design is being built in which city?",
+    "options": [
+      "Ujjain",
+      "Haridwar",
+      "Varanasi",
+      "Nashik"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Its design features trident-shaped floodlights and a crescent-moon-shaped roof."
+  },
+  {
+    "id": "cricket-154",
+    "q": "In which city is the M.A. Chidambaram Stadium, also called Chepauk?",
+    "options": [
+      "Chennai",
+      "Madurai",
+      "Hyderabad",
+      "Coimbatore"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "India's first Test win came at this ground in 1952."
+  },
+  {
+    "id": "cricket-155",
+    "q": "In which city is the Rajiv Gandhi International Cricket Stadium?",
+    "options": [
+      "Chennai",
+      "Bengaluru",
+      "Hyderabad",
+      "Visakhapatnam"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It is home to Sunrisers Hyderabad."
+  },
+  {
+    "id": "cricket-156",
+    "q": "In which year was cricket first played at the Olympics?",
+    "options": [
+      "1936",
+      "1920",
+      "1896",
+      "1900"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Great Britain beat France in the only match, in Paris."
+  },
+  {
+    "id": "cricket-157",
+    "q": "At which Olympic Games is cricket set to return?",
+    "options": [
+      "Paris 2024",
+      "Los Angeles 2028",
+      "Tokyo 2020",
+      "Brisbane 2032"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It will be played in the T20 format."
+  },
+  {
+    "id": "cricket-158",
+    "q": "How many balls does each team face in an innings of 'The Hundred'?",
+    "options": [
+      "100",
+      "120",
+      "60",
+      "90"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Bowlers deliver sets of 5 or 10 balls."
+  },
+  {
+    "id": "cricket-159",
+    "q": "How many overs make up the powerplay in a T20 international innings?",
+    "options": [
+      "6",
+      "10",
+      "4",
+      "8"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Only two fielders may be outside the 30-yard circle during it."
+  },
+  {
+    "id": "cricket-160",
+    "q": "A lower-order batter sent in near the end of a day's play to protect a better batter is called a?",
+    "options": [
+      "Night owl",
+      "Nightwatchman",
+      "Pinch hitter",
+      "Tail guard"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Australia's Jason Gillespie scored 201* as a nightwatchman in 2006."
+  },
+  {
+    "id": "cricket-161",
+    "q": "In which dismissal does the bowler NOT get credit for the wicket?",
+    "options": [
+      "LBW",
+      "Run out",
+      "Stumped",
+      "Bowled"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "A run-out is credited to the fielders, not the bowler."
+  },
+  {
+    "id": "cricket-162",
+    "q": "An umpire stretching both arms out horizontally signals a?",
+    "options": [
+      "Wide",
+      "Dead ball",
+      "No-ball",
+      "Bye"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "A no-ball is signalled with one arm out horizontally."
+  },
+  {
+    "id": "cricket-163",
+    "q": "Runs scored when the ball passes the batter and keeper without touching the bat or body are called?",
+    "options": [
+      "Leg byes",
+      "Wides",
+      "Byes",
+      "Overthrows"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Runs off the batter's body are leg byes."
+  },
+  {
+    "id": "cricket-164",
+    "q": "Being dismissed for a duck in both innings of a match is called a?",
+    "options": [
+      "Double duck",
+      "Pair",
+      "Twin zero",
+      "Brace"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "A golden duck in both innings is a 'king pair'."
+  },
+  {
+    "id": "cricket-165",
+    "q": "An over in which the bowler takes a wicket and concedes no runs is called a?",
+    "options": [
+      "Wicket maiden",
+      "Perfect over",
+      "Golden over",
+      "Clean over"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Maiden overs are rare in T20 cricket."
+  },
+  {
+    "id": "cricket-166",
+    "q": "Which Sachin Tendulkar innings in Sharjah in 1998 is remembered as the 'Desert Storm'?",
+    "options": [
+      "175 against Australia",
+      "98 against Pakistan",
+      "200* against South Africa",
+      "143 against Australia"
+    ],
+    "answer": "D",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "A sandstorm stopped play during the innings."
+  },
+  {
+    "id": "cricket-167",
+    "q": "Who was Player of the Tournament at the 2003 World Cup?",
+    "options": [
+      "Sourav Ganguly",
+      "Sachin Tendulkar",
+      "Ricky Ponting",
+      "Glenn McGrath"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Sachin scored 673 runs, then a World Cup record."
+  },
+  {
+    "id": "cricket-168",
+    "q": "Which film is about a deaf and mute boy who dreams of bowling for India?",
+    "options": [
+      "Kai Po Che!",
+      "Jersey",
+      "Iqbal",
+      "Lagaan"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Shreyas Talpade played the title role in the 2005 film."
+  },
+  {
+    "id": "cricket-169",
+    "q": "What is the title of Sachin Tendulkar's autobiography?",
+    "options": [
+      "Sunny Days",
+      "Playing It My Way",
+      "The Test of My Life",
+      "Straight from the Heart"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It was published in 2014."
+  },
+  {
+    "id": "cricket-170",
+    "q": "Which Pakistani pacer is nicknamed the 'Rawalpindi Express'?",
+    "options": [
+      "Shoaib Akhtar",
+      "Shaheen Afridi",
+      "Waqar Younis",
+      "Mohammad Asif"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "He bowled the first officially recorded 100 mph delivery in 2003."
+  },
+  {
+    "id": "cricket-171",
+    "q": "In 2018, which team's players were banned in the 'Sandpapergate' ball-tampering scandal?",
+    "options": [
+      "England",
+      "Australia",
+      "South Africa",
+      "Pakistan"
+    ],
+    "answer": "B",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Captain Steve Smith and David Warner were banned for a year."
+  },
+  {
+    "id": "cricket-172",
+    "q": "In which city was the 1987 World Cup final played?",
+    "options": [
+      "Kolkata",
+      "Mumbai",
+      "Delhi",
+      "Lahore"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Australia beat England at Eden Gardens."
+  },
+  {
+    "id": "cricket-173",
+    "q": "What is the Bangladesh cricket team nicknamed?",
+    "options": [
+      "Cheetahs",
+      "Lions",
+      "Tigers",
+      "Eagles"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The Royal Bengal Tiger is Bangladesh's national animal."
+  },
+  {
+    "id": "cricket-174",
+    "q": "The Wisden Cricketers' Almanack is often called the?",
+    "options": [
+      "Bible of Cricket",
+      "Cricketer's Diary",
+      "Book of Laws",
+      "Encyclopedia of Sport"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It has been published every year since 1864."
+  },
+  {
+    "id": "cricket-175",
+    "q": "Who captained Sri Lanka to the 1996 World Cup title?",
+    "options": [
+      "Mahela Jayawardene",
+      "Sanath Jayasuriya",
+      "Arjuna Ranatunga",
+      "Aravinda de Silva"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Sri Lanka beat Australia in the final in Lahore."
+  },
+  {
+    "id": "cricket-176",
+    "q": "Who captained India to the 2008 Under-19 World Cup title?",
+    "options": [
+      "Ravindra Jadeja",
+      "Unmukt Chand",
+      "Virat Kohli",
+      "Rohit Sharma"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The tournament was held in Malaysia."
+  },
+  {
+    "id": "cricket-177",
+    "q": "Whose running catch dismissed Viv Richards and turned the 1983 final?",
+    "options": [
+      "Roger Binny",
+      "Madan Lal",
+      "Kapil Dev",
+      "Mohinder Amarnath"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "The bowler was Madan Lal."
+  },
+  {
+    "id": "cricket-178",
+    "q": "Which wicket-keeper batter's 89* led India to a historic win at the Gabba in 2021?",
+    "options": [
+      "Rishabh Pant",
+      "KL Rahul",
+      "Wriddhiman Saha",
+      "Dinesh Karthik"
+    ],
+    "answer": "A",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "It was Australia's first Test loss at the Gabba in 32 years."
+  },
+  {
+    "id": "cricket-179",
+    "q": "A batter promoted up the order to score quickly is called a?",
+    "options": [
+      "Nightwatchman",
+      "Finisher",
+      "Pinch hitter",
+      "Anchor"
+    ],
+    "answer": "C",
+    "tier": 3,
+    "category": "Custom",
+    "fact": "Sanath Jayasuriya made the role famous in 1996."
+  },
+  {
+    "id": "cricket-180",
+    "q": "Who was Player of the Match in the 1983 World Cup final?",
+    "options": [
+      "Krishnamachari Srikkanth",
+      "Mohinder Amarnath",
+      "Madan Lal",
+      "Kapil Dev"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He was also Player of the Match in the semi-final."
+  },
+  {
+    "id": "cricket-181",
+    "q": "What total did India defend in the 1983 World Cup final?",
+    "options": [
+      "140",
+      "183",
+      "175",
+      "216"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "West Indies were bowled out for 140."
+  },
+  {
+    "id": "cricket-182",
+    "q": "Kapil Dev's famous 175* in the 1983 World Cup came against which team?",
+    "options": [
+      "Zimbabwe",
+      "Australia",
+      "England",
+      "West Indies"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "India were 17 for 5 when he walked in at Tunbridge Wells."
+  },
+  {
+    "id": "cricket-183",
+    "q": "What was Rohit Sharma's record ODI score against Sri Lanka in 2014?",
+    "options": [
+      "219",
+      "208",
+      "264",
+      "237"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It is the highest individual score in men's ODIs."
+  },
+  {
+    "id": "cricket-184",
+    "q": "How many double centuries has Rohit Sharma scored in ODIs?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "209, 264 and 208*."
+  },
+  {
+    "id": "cricket-185",
+    "q": "Who scored the fastest ODI century, off just 31 balls, in 2015?",
+    "options": [
+      "Glenn Maxwell",
+      "Corey Anderson",
+      "AB de Villiers",
+      "Shahid Afridi"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He made 149 off 44 balls against West Indies."
+  },
+  {
+    "id": "cricket-186",
+    "q": "Shahid Afridi's 37-ball ODI century in 1996 came at what age?",
+    "options": [
+      "21",
+      "16",
+      "19",
+      "18"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It was only his second ODI and his first innings."
+  },
+  {
+    "id": "cricket-187",
+    "q": "Who was the first bowler to take all 10 wickets in a Test innings?",
+    "options": [
+      "Sydney Barnes",
+      "Anil Kumble",
+      "Jim Laker",
+      "Richard Hadlee"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Laker took 19 wickets in the match against Australia in 1956."
+  },
+  {
+    "id": "cricket-188",
+    "q": "Which New Zealand spinner, born in Mumbai, took all 10 wickets in a Test innings in Mumbai in 2021?",
+    "options": [
+      "Rachin Ravindra",
+      "Mitchell Santner",
+      "Ajaz Patel",
+      "Ish Sodhi"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He became the third bowler to take 10 in a Test innings."
+  },
+  {
+    "id": "cricket-189",
+    "q": "Who took the first Test hat-trick by an Indian bowler?",
+    "options": [
+      "Anil Kumble",
+      "Harbhajan Singh",
+      "Kapil Dev",
+      "Irfan Pathan"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He did it against Australia at Eden Gardens in 2001."
+  },
+  {
+    "id": "cricket-190",
+    "q": "Irfan Pathan took a hat-trick in the first over of a Test in 2006 at which ground?",
+    "options": [
+      "Rawalpindi",
+      "Karachi",
+      "Multan",
+      "Lahore"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "His victims were Salman Butt, Younis Khan and Mohammad Yousuf."
+  },
+  {
+    "id": "cricket-191",
+    "q": "Which Indian scored a Test triple century, 303*, against England in Chennai in 2016?",
+    "options": [
+      "Karun Nair",
+      "Cheteshwar Pujara",
+      "Murali Vijay",
+      "KL Rahul"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It was only his third Test match."
+  },
+  {
+    "id": "cricket-192",
+    "q": "Who bowled the last over in the 2007 T20 World Cup final?",
+    "options": [
+      "Joginder Sharma",
+      "S Sreesanth",
+      "Irfan Pathan",
+      "RP Singh"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Misbah-ul-Haq's scoop was caught by Sreesanth."
+  },
+  {
+    "id": "cricket-193",
+    "q": "Who was Player of the Match in the 2002 NatWest final at Lord's?",
+    "options": [
+      "Mohammad Kaif",
+      "Sourav Ganguly",
+      "Yuvraj Singh",
+      "Virender Sehwag"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Kaif scored 87* in the chase of 326."
+  },
+  {
+    "id": "cricket-194",
+    "q": "Off whose bowling did MS Dhoni hit the winning six in the 2011 final?",
+    "options": [
+      "Thisara Perera",
+      "Nuwan Kulasekara",
+      "Lasith Malinga",
+      "Muttiah Muralitharan"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Ravi Shastri's line: 'Dhoni finishes off in style!'"
+  },
+  {
+    "id": "cricket-195",
+    "q": "How many runs did Gautam Gambhir score in the 2011 World Cup final?",
+    "options": [
+      "91",
+      "85",
+      "97",
+      "103"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He fell 3 short of a century."
+  },
+  {
+    "id": "cricket-196",
+    "q": "In what year was the first Test match played?",
+    "options": [
+      "1877",
+      "1882",
+      "1844",
+      "1901"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Australia played England at the MCG."
+  },
+  {
+    "id": "cricket-197",
+    "q": "Who captained India in its first Test match in 1932?",
+    "options": [
+      "Vijay Hazare",
+      "Lala Amarnath",
+      "C.K. Nayudu",
+      "Maharaja of Porbandar"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The match was played at Lord's."
+  },
+  {
+    "id": "cricket-198",
+    "q": "What happened to Bradman in his final Test innings in 1948?",
+    "options": [
+      "Out for a duck",
+      "Scored a century",
+      "Was not out on 99",
+      "Retired hurt"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He was bowled second ball by Eric Hollies."
+  },
+  {
+    "id": "cricket-199",
+    "q": "The 1932-33 'Bodyline' series was designed by England mainly to stop which batter?",
+    "options": [
+      "Victor Trumper",
+      "Stan McCabe",
+      "Don Bradman",
+      "Bill Ponsford"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "England captain Douglas Jardine had his bowlers bowl at the batters' bodies."
+  },
+  {
+    "id": "cricket-200",
+    "q": "Which delivery, turning away from right-handers, did Pakistan's Saqlain Mushtaq popularise?",
+    "options": [
+      "Flipper",
+      "Googly",
+      "Doosra",
+      "Carrom ball"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "'Doosra' means 'the other one' in Hindi and Urdu."
+  },
+  {
+    "id": "cricket-201",
+    "q": "Which delivery, flicked with the fingers, is associated with Ajantha Mendis and R Ashwin?",
+    "options": [
+      "Doosra",
+      "Carrom ball",
+      "Teesra",
+      "Slider"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It is named after the finger flick used in the board game carrom."
+  },
+  {
+    "id": "cricket-202",
+    "q": "Which England batter popularised the 'switch hit'?",
+    "options": [
+      "Kevin Pietersen",
+      "Joe Root",
+      "Eoin Morgan",
+      "Jos Buttler"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He first played it against New Zealand in 2008."
+  },
+  {
+    "id": "cricket-203",
+    "q": "Which score is considered unlucky in cricket, called a 'Nelson'?",
+    "options": [
+      "13",
+      "111",
+      "99",
+      "222"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Umpire David Shepherd used to hop on one leg whenever the score was 111."
+  },
+  {
+    "id": "cricket-204",
+    "q": "In a five-day Test, how big must the first-innings lead be to enforce the follow-on?",
+    "options": [
+      "100 runs",
+      "250 runs",
+      "150 runs",
+      "200 runs"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "In a four-day match the margin is 150."
+  },
+  {
+    "id": "cricket-205",
+    "q": "Approximately how much does a men's cricket ball weigh?",
+    "options": [
+      "160 grams",
+      "100 grams",
+      "300 grams",
+      "220 grams"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Between 155.9 and 163 grams."
+  },
+  {
+    "id": "cricket-206",
+    "q": "Which Uttar Pradesh city is home to SG and is a major hub for cricket bat and ball making?",
+    "options": [
+      "Kanpur",
+      "Aligarh",
+      "Agra",
+      "Meerut"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "SG stands for Sanspareils Greenlands."
+  },
+  {
+    "id": "cricket-207",
+    "q": "Who was India's first coach from abroad, appointed in 2000?",
+    "options": [
+      "Gary Kirsten",
+      "Duncan Fletcher",
+      "Greg Chappell",
+      "John Wright"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Wright was a former New Zealand opener."
+  },
+  {
+    "id": "cricket-208",
+    "q": "Who coached India to the 2011 World Cup title?",
+    "options": [
+      "Greg Chappell",
+      "Gary Kirsten",
+      "John Wright",
+      "Duncan Fletcher"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The players carried Sachin around the Wankhede on their shoulders after the win."
+  },
+  {
+    "id": "cricket-209",
+    "q": "Who was dismissed 'timed out' in the 2023 World Cup, a first in international cricket?",
+    "options": [
+      "Angelo Mathews",
+      "Kusal Mendis",
+      "Dasun Shanaka",
+      "Shakib Al Hasan"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "His helmet strap broke as he got ready to face his first ball."
+  },
+  {
+    "id": "cricket-210",
+    "q": "Where was India's first ever day-night Test played in 2019?",
+    "options": [
+      "Eden Gardens, Kolkata",
+      "Adelaide Oval",
+      "Narendra Modi Stadium, Ahmedabad",
+      "Wankhede Stadium, Mumbai"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "India beat Bangladesh using a pink ball."
+  },
+  {
+    "id": "cricket-211",
+    "q": "Which teams played the first ever day-night Test, in 2015?",
+    "options": [
+      "Australia and New Zealand",
+      "India and Bangladesh",
+      "Pakistan and Sri Lanka",
+      "England and West Indies"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It was played at the Adelaide Oval."
+  },
+  {
+    "id": "cricket-212",
+    "q": "What was India's score in its lowest Test total, at Adelaide in 2020?",
+    "options": [
+      "66 all out",
+      "58 all out",
+      "36 all out",
+      "42 all out"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "No Indian batter reached double figures."
+  },
+  {
+    "id": "cricket-213",
+    "q": "Who captained India in the 2021 Gabba win after Kohli went home on paternity leave?",
+    "options": [
+      "Rishabh Pant",
+      "Cheteshwar Pujara",
+      "Ajinkya Rahane",
+      "Rohit Sharma"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "India won the series 2-1."
+  },
+  {
+    "id": "cricket-214",
+    "q": "How many full member countries does the ICC have?",
+    "options": [
+      "16",
+      "14",
+      "10",
+      "12"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Afghanistan and Ireland became full members in 2017."
+  },
+  {
+    "id": "cricket-215",
+    "q": "The Irani Cup is played between the Ranji Trophy champions and?",
+    "options": [
+      "India A",
+      "Previous year's champions",
+      "Rest of India",
+      "Duleep Trophy winners"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It started in 1959-60."
+  },
+  {
+    "id": "cricket-216",
+    "q": "Which domestic tournament in India is played in the T20 format?",
+    "options": [
+      "Ranji Trophy",
+      "Vijay Hazare Trophy",
+      "Syed Mushtaq Ali Trophy",
+      "Duleep Trophy"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The Vijay Hazare Trophy is the one-day tournament."
+  },
+  {
+    "id": "cricket-217",
+    "q": "Which Indian spinner bowls left-arm wrist spin, once called 'chinaman'?",
+    "options": [
+      "Yuzvendra Chahal",
+      "Axar Patel",
+      "Kuldeep Yadav",
+      "Ravindra Jadeja"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Chahal is a right-arm leg-spinner."
+  },
+  {
+    "id": "cricket-218",
+    "q": "Which of these was NOT part of India's famous spin quartet of the 1960s-70s?",
+    "options": [
+      "B.S. Chandrasekhar",
+      "Anil Kumble",
+      "E.A.S. Prasanna",
+      "Bishan Singh Bedi"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The fourth member was S. Venkataraghavan."
+  },
+  {
+    "id": "cricket-219",
+    "q": "Who was the first to hit six sixes in an over in an ODI?",
+    "options": [
+      "Herschelle Gibbs",
+      "Yuvraj Singh",
+      "Kieron Pollard",
+      "Shahid Afridi"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He did it against the Netherlands in the 2007 World Cup."
+  },
+  {
+    "id": "cricket-220",
+    "q": "Who was the first to hit six sixes in an over in first-class cricket, in 1968?",
+    "options": [
+      "Viv Richards",
+      "Clive Lloyd",
+      "Ravi Shastri",
+      "Garfield Sobers"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The bowler was Malcolm Nash of Glamorgan."
+  },
+  {
+    "id": "cricket-221",
+    "q": "Carlos Brathwaite hit four sixes in a row to win the 2016 T20 World Cup off which bowler?",
+    "options": [
+      "Chris Jordan",
+      "Ben Stokes",
+      "Adil Rashid",
+      "Liam Plunkett"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Commentator Ian Bishop shouted, 'Remember the name!'"
+  },
+  {
+    "id": "cricket-222",
+    "q": "Which team was the first to win the T20 World Cup twice?",
+    "options": [
+      "West Indies",
+      "England",
+      "India",
+      "Australia"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "They won in 2012 and 2016."
+  },
+  {
+    "id": "cricket-223",
+    "q": "Which team was knocked out after the famous tied 1999 World Cup semi-final?",
+    "options": [
+      "Pakistan",
+      "South Africa",
+      "New Zealand",
+      "Australia"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Allan Donald was run out going for the winning run."
+  },
+  {
+    "id": "cricket-224",
+    "q": "Which team won the 2017 Champions Trophy, beating India in the final?",
+    "options": [
+      "Sri Lanka",
+      "Bangladesh",
+      "England",
+      "Pakistan"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Fakhar Zaman scored a century in the final at The Oval."
+  },
+  {
+    "id": "cricket-225",
+    "q": "The 2002 Champions Trophy title was shared by India and which team after the final was washed out?",
+    "options": [
+      "England",
+      "Australia",
+      "Pakistan",
+      "Sri Lanka"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Rain washed out the final twice, including the reserve day."
+  },
+  {
+    "id": "cricket-226",
+    "q": "Which team won the 2025 World Test Championship final at Lord's?",
+    "options": [
+      "England",
+      "South Africa",
+      "Australia",
+      "India"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Aiden Markram scored 136 in the run chase."
+  },
+  {
+    "id": "cricket-227",
+    "q": "What did Adam Gilchrist put in his glove while scoring 149 in the 2007 World Cup final?",
+    "options": [
+      "A wristband",
+      "A squash ball",
+      "A tennis ball",
+      "A coin"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It helped him grip the bat better."
+  },
+  {
+    "id": "cricket-228",
+    "q": "Which Australian batter scored 137 in the 2023 World Cup final against India?",
+    "options": [
+      "Mitchell Marsh",
+      "Marnus Labuschagne",
+      "David Warner",
+      "Travis Head"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He was also Player of the Match in the semi-final."
+  },
+  {
+    "id": "cricket-229",
+    "q": "Who was Player of the Tournament at the 2019 World Cup?",
+    "options": [
+      "Mitchell Starc",
+      "Rohit Sharma",
+      "Kane Williamson",
+      "Ben Stokes"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He scored 578 runs as New Zealand's captain."
+  },
+  {
+    "id": "cricket-230",
+    "q": "Which team did Anil Kumble bowl against with a broken, bandaged jaw in 2002?",
+    "options": [
+      "West Indies",
+      "Pakistan",
+      "England",
+      "Australia"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He dismissed Brian Lara despite the injury."
+  },
+  {
+    "id": "cricket-231",
+    "q": "Which car did Ravi Shastri win as 'Champion of Champions' in 1985?",
+    "options": [
+      "BMW",
+      "Audi",
+      "Volvo",
+      "Mercedes"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "His teammates celebrated by riding on the car around the MCG."
+  },
+  {
+    "id": "cricket-232",
+    "q": "In 2025, which 14-year-old smashed a 35-ball century in the IPL?",
+    "options": [
+      "Vaibhav Suryavanshi",
+      "Ayush Mhatre",
+      "Musheer Khan",
+      "Priyansh Arya"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He scored it for Rajasthan Royals against Gujarat Titans."
+  },
+  {
+    "id": "cricket-233",
+    "q": "Which player became the most expensive IPL buy at ₹27 crore in the 2025 auction?",
+    "options": [
+      "Mitchell Starc",
+      "Rishabh Pant",
+      "Shreyas Iyer",
+      "Venkatesh Iyer"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He was bought by Lucknow Super Giants."
+  },
+  {
+    "id": "cricket-234",
+    "q": "Who captained KKR to the 2024 IPL title?",
+    "options": [
+      "Shreyas Iyer",
+      "Gautam Gambhir",
+      "Andre Russell",
+      "Nitish Rana"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It was KKR's third IPL title."
+  },
+  {
+    "id": "cricket-235",
+    "q": "Who captained RCB to the 2024 Women's Premier League title?",
+    "options": [
+      "Ellyse Perry",
+      "Sophie Devine",
+      "Smriti Mandhana",
+      "Richa Ghosh"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It was RCB's first trophy of any kind."
+  },
+  {
+    "id": "cricket-236",
+    "q": "Harmanpreet Kaur's famous 171* in the 2017 World Cup semi-final came against?",
+    "options": [
+      "South Africa",
+      "New Zealand",
+      "Australia",
+      "England"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "She hit 20 fours and 7 sixes."
+  },
+  {
+    "id": "cricket-237",
+    "q": "Which IPL rule, introduced in 2023, lets a team bring in a substitute who can bat or bowl?",
+    "options": [
+      "Super Sub",
+      "Impact Player",
+      "Strategic Swap",
+      "Power Player"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Each team names substitutes before the toss and may use one of them during the match."
+  },
+  {
+    "id": "cricket-238",
+    "q": "In one-day internationals, how many fielders may be outside the 30-yard circle in the first powerplay (overs 1-10)?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Up to 4 are allowed in overs 11-40 and 5 in overs 41-50."
+  },
+  {
+    "id": "cricket-239",
+    "q": "An umpire touching a raised knee signals?",
+    "options": [
+      "Dead ball",
+      "Bye",
+      "Leg bye",
+      "Short run"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "A bye is signalled by raising an open palm above the head."
+  },
+  {
+    "id": "cricket-240",
+    "q": "Reverse swing usually happens with which kind of ball?",
+    "options": [
+      "A brand-new ball",
+      "A pink ball",
+      "A wet ball",
+      "An old, scuffed ball"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Pakistan's fast bowlers made it famous in the 1980s and 90s."
+  },
+  {
+    "id": "cricket-241",
+    "q": "Which South African captain was banned for life in the 2000 match-fixing scandal?",
+    "options": [
+      "Hansie Cronje",
+      "Kepler Wessels",
+      "Graeme Smith",
+      "Shaun Pollock"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Delhi Police uncovered the scandal."
+  },
+  {
+    "id": "cricket-242",
+    "q": "A poor tail-end batter is jokingly called a?",
+    "options": [
+      "Pigeon",
+      "Tortoise",
+      "Rabbit",
+      "Duckling"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "A bowler who often dismisses one batter is said to 'own his bunny'."
+  },
+  {
+    "id": "cricket-243",
+    "q": "An easy, gentle catch is called a?",
+    "options": [
+      "Dolly",
+      "Lolly",
+      "Candy",
+      "Sitter-pie"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Dropping a dolly is one of cricket's biggest embarrassments."
+  },
+  {
+    "id": "cricket-244",
+    "q": "An unplayable, beautiful delivery is often called a?",
+    "options": [
+      "Mango",
+      "Peach-pie",
+      "Jaffa",
+      "Banana"
+    ],
+    "answer": "C",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The term comes from the sweet Jaffa orange."
+  },
+  {
+    "id": "cricket-245",
+    "q": "Which deep fielding position, between deep mid-wicket and long-on, has a farmyard nickname?",
+    "options": [
+      "Horse gate",
+      "Cow corner",
+      "Pig pen",
+      "Goat lane"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It is where batters slog wild shots across the line."
+  },
+  {
+    "id": "cricket-246",
+    "q": "Who captained India's Under-19 team to its first World Cup title in 2000?",
+    "options": [
+      "Mohammad Kaif",
+      "Harbhajan Singh",
+      "Yuvraj Singh",
+      "Virender Sehwag"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Yuvraj Singh was Player of the Tournament."
+  },
+  {
+    "id": "cricket-247",
+    "q": "Which ground hosted the 2007 T20 World Cup final?",
+    "options": [
+      "SuperSport Park, Centurion",
+      "Newlands, Cape Town",
+      "Kingsmead, Durban",
+      "The Wanderers, Johannesburg"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "India beat Pakistan by 5 runs."
+  },
+  {
+    "id": "cricket-248",
+    "q": "Where was the 2024 T20 World Cup final played?",
+    "options": [
+      "Lord's, London",
+      "Kensington Oval, Barbados",
+      "MCG, Melbourne",
+      "Providence Stadium, Guyana"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "Suryakumar Yadav took a stunning boundary catch to dismiss David Miller."
+  },
+  {
+    "id": "cricket-249",
+    "q": "Which Indian captain, nicknamed 'Tiger', played Test cricket with sight in only one eye?",
+    "options": [
+      "Mansoor Ali Khan Pataudi",
+      "Nawab of Pataudi Sr",
+      "Ajit Wadekar",
+      "Vijay Hazare"
+    ],
+    "answer": "A",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He lost the use of his right eye in a car accident in 1961."
+  },
+  {
+    "id": "cricket-250",
+    "q": "The Chappell-Hadlee Trophy is contested between Australia and?",
+    "options": [
+      "West Indies",
+      "England",
+      "South Africa",
+      "New Zealand"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It is named after the Chappell and Hadlee cricket families."
+  },
+  {
+    "id": "cricket-251",
+    "q": "Mohali, home of the IS Bindra Stadium, is in which state?",
+    "options": [
+      "Haryana",
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Punjab"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The IS Bindra Stadium hosted the 2011 India vs Pakistan semi-final."
+  },
+  {
+    "id": "cricket-252",
+    "q": "Virender Sehwag's ODI double century of 219 in 2011 came against?",
+    "options": [
+      "New Zealand",
+      "Sri Lanka",
+      "South Africa",
+      "West Indies"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It was scored at the Holkar Stadium in Indore."
+  },
+  {
+    "id": "cricket-253",
+    "q": "In 2003, Sachin Tendulkar's 98 in the World Cup came against which team?",
+    "options": [
+      "Sri Lanka",
+      "England",
+      "Australia",
+      "Pakistan"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "He famously hit Shoaib Akhtar for a six over third man in Centurion."
+  },
+  {
+    "id": "cricket-254",
+    "q": "In which year did India win the first Asia Cup?",
+    "options": [
+      "1988",
+      "1984",
+      "1990",
+      "1995"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The first Asia Cup was played in Sharjah."
+  },
+  {
+    "id": "cricket-255",
+    "q": "In 2023, India won gold in both men's and women's cricket at which event?",
+    "options": [
+      "Olympics",
+      "Asian Games",
+      "SAFF Games",
+      "Commonwealth Games"
+    ],
+    "answer": "B",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "The Games were held in Hangzhou, China."
+  },
+  {
+    "id": "cricket-256",
+    "q": "Which team won the women's cricket gold at the 2022 Commonwealth Games?",
+    "options": [
+      "England",
+      "India",
+      "New Zealand",
+      "Australia"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "India won silver in Birmingham."
+  },
+  {
+    "id": "cricket-257",
+    "q": "What is Yuvraj Singh's autobiography called?",
+    "options": [
+      "Straight from the Heart",
+      "Playing It My Way",
+      "Second Innings",
+      "The Test of My Life"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It describes his fight against cancer."
+  },
+  {
+    "id": "cricket-258",
+    "q": "How many balls did Yuvraj Singh take to score his fifty against England in the 2007 T20 World Cup?",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "12"
+    ],
+    "answer": "D",
+    "tier": 4,
+    "category": "Custom",
+    "fact": "It remained the fastest T20I fifty by a batter from a full member nation for years."
+  },
+  {
+    "id": "cricket-259",
+    "q": "What is Brian Lara's record first-class score, made for Warwickshire in 1994?",
+    "options": [
+      "499",
+      "424",
+      "452*",
+      "501*"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It remains the highest score in first-class cricket."
+  },
+  {
+    "id": "cricket-260",
+    "q": "In which year was the first men's ODI played?",
+    "options": [
+      "1971",
+      "1975",
+      "1968",
+      "1965"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It was arranged when a Test in Melbourne was washed out."
+  },
+  {
+    "id": "cricket-261",
+    "q": "Who scored the first ever Test century, in 1877?",
+    "options": [
+      "Charles Bannerman",
+      "Billy Murdoch",
+      "Fred Spofforth",
+      "W.G. Grace"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He scored 165 before retiring hurt."
+  },
+  {
+    "id": "cricket-262",
+    "q": "In which year was the ICC founded, then called the Imperial Cricket Conference?",
+    "options": [
+      "1926",
+      "1909",
+      "1947",
+      "1877"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "England, Australia and South Africa were its founding members."
+  },
+  {
+    "id": "cricket-263",
+    "q": "In which year was the BCCI founded?",
+    "options": [
+      "1911",
+      "1928",
+      "1932",
+      "1947"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "India played its first Test four years later."
+  },
+  {
+    "id": "cricket-264",
+    "q": "Who scored India's first Test century, on debut in 1933?",
+    "options": [
+      "C.K. Nayudu",
+      "Vijay Merchant",
+      "Lala Amarnath",
+      "Mushtaq Ali"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He made 118 against England in Bombay."
+  },
+  {
+    "id": "cricket-265",
+    "q": "Against which team did India win its first ever Test, in 1952?",
+    "options": [
+      "Australia",
+      "Pakistan",
+      "England",
+      "New Zealand"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "India won by an innings in Madras."
+  },
+  {
+    "id": "cricket-266",
+    "q": "India won its first overseas Test series in 1968 in which country?",
+    "options": [
+      "New Zealand",
+      "England",
+      "West Indies",
+      "Australia"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "The team was captained by the Nawab of Pataudi Jr."
+  },
+  {
+    "id": "cricket-267",
+    "q": "How many runs did Sunil Gavaskar score in his debut Test series in the West Indies in 1971?",
+    "options": [
+      "554",
+      "774",
+      "650",
+      "812"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "India won the series 1-0."
+  },
+  {
+    "id": "cricket-268",
+    "q": "How many runs did Sunil Gavaskar famously score while batting all 60 overs in the 1975 World Cup?",
+    "options": [
+      "50*",
+      "12*",
+      "36*",
+      "74*"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "India lost to England by 202 runs."
+  },
+  {
+    "id": "cricket-269",
+    "q": "What is New Zealand's record low Test score, the lowest ever in Tests, from 1955?",
+    "options": [
+      "42",
+      "30",
+      "36",
+      "26"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "England bowled them out in Auckland."
+  },
+  {
+    "id": "cricket-270",
+    "q": "Which teams played the first ever tied Test, in 1960?",
+    "options": [
+      "England and Australia",
+      "Australia and West Indies",
+      "England and South Africa",
+      "India and Australia"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It was played in Brisbane."
+  },
+  {
+    "id": "cricket-271",
+    "q": "The second tied Test in history, in 1986, was played in which Indian city?",
+    "options": [
+      "Chennai (Madras)",
+      "Delhi",
+      "Mumbai (Bombay)",
+      "Kolkata (Calcutta)"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "India and Australia were the teams."
+  },
+  {
+    "id": "cricket-272",
+    "q": "Why was the 1939 'Timeless Test' in Durban abandoned as a draw?",
+    "options": [
+      "The ball was lost",
+      "The umpires fell ill",
+      "Rain flooded the ground",
+      "England had to catch their ship home"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Play lasted over parts of 12 days."
+  },
+  {
+    "id": "cricket-273",
+    "q": "What was the name of Bradman's unbeaten 1948 Australian touring team?",
+    "options": [
+      "The Golden XI",
+      "The Immortals",
+      "The Unbeatables",
+      "The Invincibles"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "They went through the tour of England without a defeat."
+  },
+  {
+    "id": "cricket-274",
+    "q": "Which Victorian-era cricketer, famous for his huge beard, was called 'The Champion'?",
+    "options": [
+      "Fred Spofforth",
+      "W.G. Grace",
+      "Jack Hobbs",
+      "Ranjitsinhji"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He played first-class cricket for 44 seasons."
+  },
+  {
+    "id": "cricket-275",
+    "q": "Which English bowler invented the googly around 1900?",
+    "options": [
+      "Bernard Bosanquet",
+      "Wilfred Rhodes",
+      "Hedley Verity",
+      "Sydney Barnes"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "In Australia, the googly was once called a 'Bosie'."
+  },
+  {
+    "id": "cricket-276",
+    "q": "Who was the first concussion substitute in Test cricket, in 2019?",
+    "options": [
+      "Cameron Green",
+      "Steve Smith",
+      "Travis Head",
+      "Marnus Labuschagne"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He replaced Steve Smith during the Lord's Ashes Test."
+  },
+  {
+    "id": "cricket-277",
+    "q": "Who was the first cricketer, man or woman, to score an ODI double century?",
+    "options": [
+      "Sachin Tendulkar",
+      "Charlotte Edwards",
+      "Belinda Clark",
+      "Mithali Raj"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "She scored 229* against Denmark in Mumbai in 1997."
+  },
+  {
+    "id": "cricket-278",
+    "q": "Which team won the first Women's Cricket World Cup in 1973?",
+    "options": [
+      "New Zealand",
+      "India",
+      "England",
+      "Australia"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It was held two years before the first men's World Cup."
+  },
+  {
+    "id": "cricket-279",
+    "q": "Which Indian took a hat-trick in the 1987 World Cup, the first hat-trick in World Cup history?",
+    "options": [
+      "Chetan Sharma",
+      "Manoj Prabhakar",
+      "Maninder Singh",
+      "Kapil Dev"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He took it against New Zealand in Nagpur."
+  },
+  {
+    "id": "cricket-280",
+    "q": "Who took the first hat-trick in IPL history, in 2008?",
+    "options": [
+      "Makhaya Ntini",
+      "Amit Mishra",
+      "Lakshmipathy Balaji",
+      "Yuvraj Singh"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He did it for CSK against Kings XI Punjab."
+  },
+  {
+    "id": "cricket-281",
+    "q": "Who captained Deccan Chargers to the 2009 IPL title?",
+    "options": [
+      "Andrew Symonds",
+      "Rohit Sharma",
+      "Adam Gilchrist",
+      "VVS Laxman"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Deccan Chargers had finished last in 2008."
+  },
+  {
+    "id": "cricket-282",
+    "q": "What was the first edition of the Champions Trophy, in 1998, originally called?",
+    "options": [
+      "Asia-Africa Cup",
+      "Super Series",
+      "Mini World Cup",
+      "ICC KnockOut Trophy"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "South Africa won it in Dhaka."
+  },
+  {
+    "id": "cricket-283",
+    "q": "What is Virender Sehwag's highest Test score?",
+    "options": [
+      "319",
+      "309",
+      "254",
+      "293"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He made it against South Africa in Chennai in 2008."
+  },
+  {
+    "id": "cricket-284",
+    "q": "Which Indian took 6 sixes in an over in first-class cricket in 1985?",
+    "options": [
+      "Sandeep Patil",
+      "Kapil Dev",
+      "Mohinder Amarnath",
+      "Ravi Shastri"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "He did it for Bombay against Baroda bowler Tilak Raj."
+  },
+  {
+    "id": "cricket-285",
+    "q": "Which Indian community founded the Oriental Cricket Club in Bombay in 1848?",
+    "options": [
+      "Gujaratis",
+      "Konkanis",
+      "Marathas",
+      "Parsis"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "The Parsis also toured England in 1886."
+  },
+  {
+    "id": "cricket-286",
+    "q": "The earliest recorded cricket in India was played in 1721 by British sailors at which place?",
+    "options": [
+      "Madras, Tamil Nadu",
+      "Cambay (Khambhat), Gujarat",
+      "Calcutta, Bengal",
+      "Surat, Gujarat"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "The Calcutta Cricket Club followed in 1792."
+  },
+  {
+    "id": "cricket-287",
+    "q": "How many bouncers per over are allowed in men's ODIs?",
+    "options": [
+      "1",
+      "Unlimited",
+      "2",
+      "3"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "In T20 internationals only one is allowed per over."
+  },
+  {
+    "id": "cricket-288",
+    "q": "What is the maximum width of a cricket bat under the Laws?",
+    "options": [
+      "9.5 cm",
+      "10.8 cm (4.25 inches)",
+      "15 cm",
+      "12 cm"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Rules on bat size were added after a batter in 1771 used a bat as wide as the stumps."
+  },
+  {
+    "id": "cricket-289",
+    "q": "How tall are the stumps above the ground?",
+    "options": [
+      "30 inches",
+      "28 inches (71.1 cm)",
+      "24 inches",
+      "36 inches"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "The whole wicket is 9 inches (22.86 cm) wide."
+  },
+  {
+    "id": "cricket-290",
+    "q": "Cricket slang for a five-wicket haul, named after a Hollywood actress, is a?",
+    "options": [
+      "Angelina",
+      "Michelle",
+      "Julia",
+      "Marilyn"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It comes from 'Michelle Pfeiffer', which rhymes with 'five-for'."
+  },
+  {
+    "id": "cricket-291",
+    "q": "Which Indian won Player of the Match in the 2008 Under-19 World Cup final?",
+    "options": [
+      "Ravindra Jadeja",
+      "Virat Kohli",
+      "Ajitesh Argal",
+      "Saurabh Tiwary"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "The medium-pacer took 2 wickets in the final against South Africa."
+  },
+  {
+    "id": "cricket-292",
+    "q": "Which method for revising rain-affected targets was devised by a Keralite engineer?",
+    "options": [
+      "VJD method",
+      "NRR method",
+      "PARD method",
+      "DLS method"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It was devised by V. Jayadevan and used in Indian domestic cricket."
+  },
+  {
+    "id": "cricket-293",
+    "q": "Who added the 'S' to the Duckworth-Lewis method in 2014?",
+    "options": [
+      "Simon Stern",
+      "Stuart Smith",
+      "Steven Stern",
+      "Steve Smith"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Stern is an Australian statistician."
+  },
+  {
+    "id": "cricket-294",
+    "q": "Which team won the men's cricket gold at the 1998 Commonwealth Games in Kuala Lumpur?",
+    "options": [
+      "India",
+      "Australia",
+      "New Zealand",
+      "South Africa"
+    ],
+    "answer": "D",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It was the only time men's cricket was played at the Games."
+  },
+  {
+    "id": "cricket-295",
+    "q": "The Frank Worrell Trophy is contested between West Indies and?",
+    "options": [
+      "England",
+      "Australia",
+      "India",
+      "Pakistan"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Frank Worrell was the first black captain of the West Indies."
+  },
+  {
+    "id": "cricket-296",
+    "q": "Which umpire was known for his crooked 'out' finger?",
+    "options": [
+      "Steve Bucknor",
+      "Billy Bowden",
+      "Dickie Bird",
+      "Simon Taufel"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Arthritis made it painful for him to raise a straight finger."
+  },
+  {
+    "id": "cricket-297",
+    "q": "Sunil Gavaskar's 34 Test centuries record was broken by whom in 2005?",
+    "options": [
+      "Steve Waugh",
+      "Ricky Ponting",
+      "Sachin Tendulkar",
+      "Brian Lara"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Sachin scored his 35th against Sri Lanka in Delhi."
+  },
+  {
+    "id": "cricket-298",
+    "q": "Which Indian captain won Test series in both the West Indies and England in 1971?",
+    "options": [
+      "Ajit Wadekar",
+      "Sunil Gavaskar",
+      "Bishan Singh Bedi",
+      "Tiger Pataudi"
+    ],
+    "answer": "A",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It was India's first Test series win in both countries."
+  },
+  {
+    "id": "cricket-299",
+    "q": "Who was the first Indian to score a century in an ODI World Cup?",
+    "options": [
+      "Krishnamachari Srikkanth",
+      "Kapil Dev",
+      "Sunil Gavaskar",
+      "Sachin Tendulkar"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "His 175* against Zimbabwe in 1983 was India's first World Cup hundred."
+  },
+  {
+    "id": "cricket-300",
+    "q": "Muralitharan's 800th and final Test wicket was which Indian batter?",
+    "options": [
+      "Ishant Sharma",
+      "Zaheer Khan",
+      "Pragyan Ojha",
+      "Harbhajan Singh"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "It came at Galle in July 2010."
+  },
+  {
+    "id": "cricket-301",
+    "q": "The Ashes urn is famously said to contain the ashes of a burnt?",
+    "options": [
+      "Bat",
+      "Scorebook",
+      "Bail",
+      "Glove"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "The urn has stayed at the MCC Museum at Lord's since 1927."
+  },
+  {
+    "id": "cricket-302",
+    "q": "Mithali Raj is often called the?",
+    "options": [
+      "Little Master",
+      "Lady Tendulkar",
+      "Iron Lady",
+      "Queen Bee"
+    ],
+    "answer": "B",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "She made her ODI debut in 1999 with a century."
+  },
+  {
+    "id": "cricket-303",
+    "q": "Which Englishman captained England during the 1932-33 'Bodyline' series?",
+    "options": [
+      "Gubby Allen",
+      "Harold Larwood",
+      "Douglas Jardine",
+      "Wally Hammond"
+    ],
+    "answer": "C",
+    "tier": 5,
+    "category": "Custom",
+    "fact": "Harold Larwood was his chief fast bowler."
+  }
+]
